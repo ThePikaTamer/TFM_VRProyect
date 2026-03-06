@@ -5,17 +5,22 @@ using UnityEngine.UI;
 
 public class DayStateChanger : MonoBehaviour
 {
+    //Mundos
     [SerializeField] GameObject dayWorld;
     [SerializeField] GameObject nightWorld;
     //pueden no usarse
     [SerializeField] GameObject dayCharas;
     [SerializeField] GameObject nightCharas;
+    
     //
     [SerializeField] GameObject lightSlider; //UI
     [SerializeField] GameObject player;
 
     public bool isNight = false;
-    public bool canAct = true;
+    bool isChangingWorld = false;
+
+    [SerializeField] GameObject palanca;
+    [SerializeField] Animator palancaAnimator;
 
     //public AudioSource audioManager;
     //[SerializeField] AudioClip switchWorldClip;
@@ -26,13 +31,13 @@ public class DayStateChanger : MonoBehaviour
         isNight = false;
         //ActualizarMundo();
         //audioManager = GameObject.FindGameObjectWithTag("SoundM").GetComponent<AudioSource>();
+        palancaAnimator = palanca.GetComponent<Animator>();
+        ActualizarMundo();
     }
 
-    // Update is called once per frame
-    void Update()
+    public void palancaActiva()
     {
-        // Pulsar E para cambiar de estado
-        if (Input.GetKeyDown(KeyCode.E) && canAct)
+        if (!isChangingWorld)
         {
             StartCoroutine(CambiarMundo());
         }
@@ -40,29 +45,31 @@ public class DayStateChanger : MonoBehaviour
 
     IEnumerator CambiarMundo()
     {
-        canAct = false; // bloqueamos acciones mientras dura el "cambio"
+        isChangingWorld = true;
 
-        //audioManager.PlayOneShot(switchWorldClip);
+        // Cambiar animación de la palanca
+        palancaAnimator.SetBool("ActivarPalanca", !isNight);
 
-        /*if (!isNight)
-            player.GetComponent<PlayerController>().GetAnimator().CrossFade("PutOnMask", 1.0f);
-        else
-            player.GetComponent<PlayerController>().GetAnimator().CrossFade("PutOffMask", 1.0f);*/
+        // Esperar a que empiece la animación
+        yield return null;
 
-        yield return new WaitForSeconds(1f); // espera X segundos durante la animacion
-        //la animación serán unos efectos y sonido
+        // Obtener duración de la animación actual
+        AnimatorStateInfo animState = palancaAnimator.GetCurrentAnimatorStateInfo(0);
+        float animationDuration = animState.length;
+
+        yield return new WaitForSeconds(animationDuration);
 
         // Actualizamos el mundo
         isNight = !isNight;
         ActualizarMundo();
 
-        canAct = true; // desbloqueamos acciones
+        isChangingWorld = false;
     }
 
     public void ActualizarMundo()
     {
         // Mundos
-        nightWorld.SetActive(!isNight);
-        dayWorld.SetActive(isNight);
+        nightWorld.SetActive(isNight);
+        dayWorld.SetActive(!isNight);
     }
 }
