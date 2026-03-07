@@ -7,7 +7,7 @@ public class LeafRandomizer : MonoBehaviour
     [SerializeField] List<GameObject> hojas; // hasta 9 hojas posibles
     public int numeroHojas;
 
-    void Start()
+    void Awake()
     {
         GenerarHojas();
     }
