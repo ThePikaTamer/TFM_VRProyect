@@ -17,10 +17,9 @@ public class DayStateChanger : MonoBehaviour
     [SerializeField] GameObject player;
 
     public bool isNight = false;
-    bool isChangingWorld = false;
+    //bool isChangingWorld = false;
 
-    [SerializeField] GameObject palanca;
-    [SerializeField] Animator palancaAnimator;
+    //[SerializeField] GameObject palanca;
 
     //public AudioSource audioManager;
     //[SerializeField] AudioClip switchWorldClip;
@@ -28,43 +27,61 @@ public class DayStateChanger : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        isNight = false;
-        //ActualizarMundo();
+        //isNight = false;
         //audioManager = GameObject.FindGameObjectWithTag("SoundM").GetComponent<AudioSource>();
-        palancaAnimator = palanca.GetComponent<Animator>();
         ActualizarMundo();
     }
 
-    public void palancaActiva()
+
+    private void OnTriggerEnter(Collider other)
     {
-        if (!isChangingWorld)
+        if (other.CompareTag("DayZone") && isNight)
         {
-            StartCoroutine(CambiarMundo());
+            isNight = false;
+            ActualizarMundo();
+        }
+
+        if (other.CompareTag("NightZone") && !isNight)
+        {
+            isNight = true;
+            ActualizarMundo();
         }
     }
 
-    IEnumerator CambiarMundo()
+    /*void CambiarEstado(bool nightState)
+    {
+        if (isChangingWorld) return;
+
+        isChangingWorld = true;
+
+        isNight = nightState;
+        ActualizarMundo();
+
+        isChangingWorld = false;
+    }
+    */
+    /*IEnumerator CambiarMundo()
     {
         isChangingWorld = true;
 
         // Cambiar animación de la palanca
-        palancaAnimator.SetBool("ActivarPalanca", !isNight);
+        //palancaAnimator.SetBool("ActivarPalanca", !isNight);
 
         // Esperar a que empiece la animación
         yield return null;
 
         // Obtener duración de la animación actual
-        AnimatorStateInfo animState = palancaAnimator.GetCurrentAnimatorStateInfo(0);
-        float animationDuration = animState.length;
+        //AnimatorStateInfo animState = palancaAnimator.GetCurrentAnimatorStateInfo(0);
+        //float animationDuration = animState.length;
 
-        yield return new WaitForSeconds(animationDuration);
+        //yield return new WaitForSeconds(animationDuration);
 
         // Actualizamos el mundo
         isNight = !isNight;
         ActualizarMundo();
 
         isChangingWorld = false;
-    }
+    }*/
 
     public void ActualizarMundo()
     {
