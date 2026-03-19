@@ -1,0 +1,285 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1649890837157832579
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5695822823050085938}
+  m_Layer: 0
+  m_Name: LauburuFull
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5695822823050085938
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1649890837157832579}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.16389537, y: 1.2232097, z: 0.24849331}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4836250061431312254}
+  - {fileID: 7746827845224800488}
+  - {fileID: 8993884871762692363}
+  - {fileID: 8531158309046514495}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &4942549630759889045
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5695822823050085938}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.16389537
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4567902
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25322172
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_Name
+      value: lauburu_centro
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+--- !u!4 &4836250061431312254 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+  m_PrefabInstance: {fileID: 4942549630759889045}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7784748603410990851
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5695822823050085938}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.16389537
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4567902
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25322172
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000007
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000008
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.49999925
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999928
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_Name
+      value: lauburu_centro (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+--- !u!4 &7746827845224800488 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+  m_PrefabInstance: {fileID: 7784748603410990851}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8209633540068578516
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5695822823050085938}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.16389537
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4567902
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25322172
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000018849969
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0000018700957
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -180
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_Name
+      value: lauburu_centro (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+--- !u!4 &8531158309046514495 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+  m_PrefabInstance: {fileID: 8209633540068578516}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8888429866346720992
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5695822823050085938}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.16389537
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4567902
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25322172
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.49999797
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.49999797
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.5000021
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.5000021
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -270
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+      propertyPath: m_Name
+      value: lauburu_centro (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+--- !u!4 &8993884871762692363 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0ddd7fb6f7992024b97b262a05b980c9, type: 3}
+  m_PrefabInstance: {fileID: 8888429866346720992}
+  m_PrefabAsset: {fileID: 0}
