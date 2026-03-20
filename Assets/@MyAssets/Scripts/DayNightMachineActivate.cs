@@ -7,7 +7,9 @@ public class DayNightMachineActivate : MonoBehaviour
 {
     [SerializeField] int numItemsPlaced = 0;
     public GameObject planca;
-    
+
+    public Animator machineAnimator;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -19,13 +21,22 @@ public class DayNightMachineActivate : MonoBehaviour
     {
         if(numItemsPlaced == 4)
         {
-            planca.SetActive(true);
-            this.enabled = false;
+            StartCoroutine(activarMaquinaCR());
         }
     }
 
     public void AddAnoterItem()
     {
         numItemsPlaced++;
+    }
+
+
+    IEnumerator activarMaquinaCR()
+    {
+        planca.SetActive(true);
+        machineAnimator.SetBool("IsCorrect", true);
+
+        yield return new WaitForSeconds(1f);
+        this.enabled = false;
     }
 }
