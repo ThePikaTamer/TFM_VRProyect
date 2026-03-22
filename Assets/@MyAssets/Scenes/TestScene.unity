@@ -51971,6 +51971,7 @@ GameObject:
   - component: {fileID: 1806118229}
   - component: {fileID: 1806118231}
   - component: {fileID: 1806118230}
+  - component: {fileID: 1806118232}
   m_Layer: 0
   m_Name: Aker
   m_TagString: Untagged
@@ -52003,16 +52004,16 @@ NavMeshAgent:
   m_GameObject: {fileID: 1806118228}
   m_Enabled: 1
   m_AgentTypeID: -1372625422
-  m_Radius: 0.5
+  m_Radius: 0.45
   m_Speed: 3.5
   m_Acceleration: 8
   avoidancePriority: 50
   m_AngularSpeed: 120
-  m_StoppingDistance: 0
+  m_StoppingDistance: 0.5
   m_AutoTraverseOffMeshLink: 1
   m_AutoBraking: 1
   m_AutoRepath: 1
-  m_Height: 2
+  m_Height: 1.12
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
@@ -52043,6 +52044,21 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &1806118232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1806118228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b870103975c33446a12e9a349b0b597, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agent: {fileID: 1806118230}
+  cuernoIzquierdo: {fileID: 446169804}
+  cuernoDerecho: {fileID: 76218172}
 --- !u!1 &1806142328
 GameObject:
   m_ObjectHideFlags: 0
@@ -58964,8 +58980,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 0.412711, z: 0.5596766}
-  m_Center: {x: 0, y: -0.050867535, z: 0.28388986}
+  m_Size: {x: 0.19365194, y: 0.412711, z: 0.5596766}
+  m_Center: {x: 0.0016970247, y: -0.050867535, z: 0.28388986}
 --- !u!1 &1975071750 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8771091787928289351, guid: a10e5924535fc0f4bbdda86354fb0b5b, type: 3}
