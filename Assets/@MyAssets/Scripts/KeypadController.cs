@@ -75,6 +75,7 @@ public class KeypadController : MonoBehaviour
             onCorrectPAssword.Invoke();
             hasUsedCorrectCode = true;
             codeDisplay.text = successText;
+            StartCoroutine(removeKeyPad());
         }
     }
 
@@ -110,5 +111,12 @@ public class KeypadController : MonoBehaviour
 
         inputPasswordList.Clear();
         codeDisplay.text = "Enter code...";
+    }
+
+    IEnumerator removeKeyPad()
+    {
+        yield return new WaitForSeconds(resetTime);
+        
+        this.gameObject.SetActive(false);//quitar la interfaz de la pantalla para que no moleste
     }
 }
