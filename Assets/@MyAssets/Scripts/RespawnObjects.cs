@@ -10,10 +10,8 @@ public class RespawnObjects : MonoBehaviour
     //REcordatorio: comprobar para la posición de bolsa y la final
 
     [Header("Configuración de respawn")]
-    public Transform referencePoint;
-
-    public float respawnTime = 15f;
-
+    //public Transform referencePoint;
+    public float respawnTime = 7f;
     public float distanceThreshold = 0.5f;
 
     XRGrabInteractable grabInteractable;
@@ -22,6 +20,10 @@ public class RespawnObjects : MonoBehaviour
     bool isGrabbed = false;
     float timer = 0f;
 
+    Vector3 respawnPosition;
+    Quaternion respawnRotation;
+
+
     void Awake()
     {
         grabInteractable = GetComponent<XRGrabInteractable>();
@@ -29,6 +31,17 @@ public class RespawnObjects : MonoBehaviour
 
         grabInteractable.selectEntered.AddListener(OnGrab);
         grabInteractable.selectExited.AddListener(OnRelease);
+    }
+
+    IEnumerator Start()
+    {
+        // Esperar un pequeño tiempo para asegurarnos de que la fuerza ya se aplicó
+        yield return new WaitForSeconds(0.2f);
+
+        // Esperar a que el objeto esté prácticamente en reposo
+        yield return new WaitUntil(() => rb.velocity.magnitude < 0.05f);
+
+        SaveRespawnPoint();
     }
 
     void OnDestroy()
@@ -47,12 +60,14 @@ public class RespawnObjects : MonoBehaviour
     void OnRelease(SelectExitEventArgs args)
     {
         isGrabbed = false;
+
+        SaveRespawnPoint();
     }
 
     void Update()
     {
         // Si no está agarrado Y está más lejos de lo permitido
-        if (!isGrabbed && Vector3.Distance(transform.position, referencePoint.position) > distanceThreshold)
+        if (!isGrabbed && Vector3.Distance(transform.position, respawnPosition) > distanceThreshold)
         {
             timer += Time.deltaTime;
             if (timer >= respawnTime)
@@ -64,6 +79,12 @@ public class RespawnObjects : MonoBehaviour
         }
     }
 
+    void SaveRespawnPoint()
+    {
+        respawnPosition = transform.position;
+        respawnRotation = transform.rotation;
+    }
+
     void Respawn()
     {
         // Detenemos toda física
@@ -71,7 +92,7 @@ public class RespawnObjects : MonoBehaviour
         rb.angularVelocity = Vector3.zero;
 
         // Teletransportamos a la posición y rotación original
-        transform.SetPositionAndRotation(referencePoint.position, referencePoint.rotation);
+        transform.SetPositionAndRotation(respawnPosition, respawnRotation);
 
         // Reiniciamos el timer
         timer = 0f;

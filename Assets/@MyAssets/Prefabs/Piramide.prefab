@@ -244,13 +244,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7655694381322244869}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d0229b90a9bcfd845ae2ba186c890ada, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  referencePoint: {fileID: 0}
-  respawnTime: 15
+  respawnTime: 7
   distanceThreshold: 0.5
 --- !u!1 &8586097960117777085
 GameObject:

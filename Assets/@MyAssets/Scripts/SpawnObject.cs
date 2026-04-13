@@ -6,7 +6,7 @@ using UnityEngine;
 public class SpawnObject : MonoBehaviour
 {
     public GameObject objectToSpawn; //tiene que ser un prefab
-    public GameObject objectToThrow;
+    //public GameObject objectToThrow;
 
     public Transform spawnPoint;
 
