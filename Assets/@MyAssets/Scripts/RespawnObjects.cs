@@ -61,7 +61,7 @@ public class RespawnObjects : MonoBehaviour
     {
         isGrabbed = false;
 
-        SaveRespawnPoint();
+        //SaveRespawnPoint();
     }
 
     void Update()

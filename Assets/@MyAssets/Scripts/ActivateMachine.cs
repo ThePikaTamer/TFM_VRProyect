@@ -10,7 +10,7 @@ public class ActivateMachine : MonoBehaviour
 
     public Animator machineAnimator;
 
-
+    public GameObject box;
 
     private void OnTriggerEnter(Collider other)
     {
@@ -28,6 +28,8 @@ public class ActivateMachine : MonoBehaviour
 
         teclado.SetActive(true);
         fire.SetActive(true);
+
+        box.GetComponent<RespawnObjects>().enabled = true;
 
         yield return new WaitForSeconds(1f);
 

@@ -1409,7 +1409,7 @@ GameObject:
   - component: {fileID: 70137595}
   - component: {fileID: 70137593}
   - component: {fileID: 70137594}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1546,7 +1546,7 @@ GameObject:
   - component: {fileID: 72580064}
   - component: {fileID: 72580062}
   - component: {fileID: 72580063}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2185,7 +2185,7 @@ GameObject:
   - component: {fileID: 77613132}
   - component: {fileID: 77613134}
   - component: {fileID: 77613133}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3039,7 +3039,7 @@ GameObject:
   - component: {fileID: 95468270}
   - component: {fileID: 95468272}
   - component: {fileID: 95468271}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3325,7 +3325,7 @@ GameObject:
   - component: {fileID: 99541367}
   - component: {fileID: 99541369}
   - component: {fileID: 99541368}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3904,7 +3904,7 @@ GameObject:
   - component: {fileID: 113870749}
   - component: {fileID: 113870747}
   - component: {fileID: 113870748}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4205,7 +4205,7 @@ GameObject:
   - component: {fileID: 116839778}
   - component: {fileID: 116839780}
   - component: {fileID: 116839779}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4816,7 +4816,7 @@ GameObject:
   - component: {fileID: 134724367}
   - component: {fileID: 134724369}
   - component: {fileID: 134724368}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5042,7 +5042,7 @@ GameObject:
   - component: {fileID: 138212777}
   - component: {fileID: 138212775}
   - component: {fileID: 138212776}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6381,7 +6381,7 @@ GameObject:
   - component: {fileID: 162009243}
   - component: {fileID: 162009245}
   - component: {fileID: 162009244}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12277,7 +12277,7 @@ GameObject:
   - component: {fileID: 217277383}
   - component: {fileID: 217277385}
   - component: {fileID: 217277384}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14146,7 +14146,7 @@ GameObject:
   - component: {fileID: 301043868}
   - component: {fileID: 301043870}
   - component: {fileID: 301043869}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14433,7 +14433,7 @@ GameObject:
   - component: {fileID: 307962421}
   - component: {fileID: 307962419}
   - component: {fileID: 307962420}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14757,7 +14757,7 @@ GameObject:
   - component: {fileID: 319101929}
   - component: {fileID: 319101927}
   - component: {fileID: 319101928}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15230,7 +15230,7 @@ GameObject:
   - component: {fileID: 347662269}
   - component: {fileID: 347662271}
   - component: {fileID: 347662270}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16972,7 +16972,7 @@ GameObject:
   - component: {fileID: 403029649}
   - component: {fileID: 403029647}
   - component: {fileID: 403029648}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17370,7 +17370,7 @@ GameObject:
   - component: {fileID: 440157357}
   - component: {fileID: 440157359}
   - component: {fileID: 440157358}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18045,15 +18045,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 467894066517995106, guid: b3ea30fe82b97e449a62f5c43e15eb0e, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 3872235917440796755, guid: b3ea30fe82b97e449a62f5c43e15eb0e, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 6114121500588380140, guid: b3ea30fe82b97e449a62f5c43e15eb0e, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7024630164404550708, guid: b3ea30fe82b97e449a62f5c43e15eb0e, type: 3}
       propertyPath: HMD
@@ -18105,11 +18105,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7024630164404550710, guid: b3ea30fe82b97e449a62f5c43e15eb0e, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7429532276547267037, guid: b3ea30fe82b97e449a62f5c43e15eb0e, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18176,7 +18176,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 452785263}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: HandlesSet (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18777,7 +18777,7 @@ GameObject:
   - component: {fileID: 507830499}
   - component: {fileID: 507830501}
   - component: {fileID: 507830500}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18896,7 +18896,7 @@ GameObject:
   - component: {fileID: 508937631}
   - component: {fileID: 508937629}
   - component: {fileID: 508937630}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20425,7 +20425,7 @@ GameObject:
   - component: {fileID: 518064801}
   - component: {fileID: 518064803}
   - component: {fileID: 518064802}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20662,9 +20662,261 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 44238678952547878, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 317614458655672824, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 341882414788256671, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 521222396592898912, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 542063675784399586, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 551290872121351241, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 552743021824758300, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 573330555838276875, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 585077285945170149, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 742593036323682333, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 854623391999996240, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 919567083695414791, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1776527581311525133, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1893593297006545789, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1993090171332990124, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2051420469348874292, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2465367846929820204, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2625289565161431966, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2770988456614787778, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2887596423464215831, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2990443612356326601, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3077135667139894838, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3110793547869394313, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3200365427548647297, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3202762425513239757, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3503317257441963013, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3557327053638759212, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3776858665321064441, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3897500855829752112, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4498773659213939663, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4638575693133796420, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4707828520642920179, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4724706129218591114, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4895635815631112604, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5003706717514971652, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5016618005325456459, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5126727322602612706, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5395857053608175276, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5396683676352184436, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5508822453745676451, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5593455253299390670, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5674877204309764336, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5765395617857874777, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5809875648853325207, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5953048503393573316, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6143542840592389207, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6161787310810516463, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6394747674397441355, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6456543845411551030, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6477391072318178342, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6508596706287592154, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6508772069402656712, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6511711002819727829, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652594320573631350, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6712779244723228288, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6734619723000058500, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6755158700073241132, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6922803883752130069, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7026255039258192640, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7241657456178891918, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7490645970809407256, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7585962579358716693, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 7585962579481558136, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_Name
       value: Climbing Wall
+      objectReference: {fileID: 0}
+    - target: {fileID: 7585962579481558136, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7585962579481558137, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_LocalPosition.x
@@ -20706,6 +20958,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7585962579641756522, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 7585962579641756523, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_LocalScale.y
       value: 6.3599997
@@ -20730,6 +20986,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7585962580643705474, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 7585962580643705477, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_ClimbProvider
       value: 
@@ -20738,6 +20998,58 @@ PrefabInstance:
       propertyPath: m_InteractionManager
       value: 
       objectReference: {fileID: 1599070439}
+    - target: {fileID: 7665311061069721854, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7747709649658836421, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7787286718170761340, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7891101573814860491, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7922036932760548972, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7948209360473482403, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8025240494742943895, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8267645673091437734, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8438392474296575168, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8504507237391985207, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8716063912594090647, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8908096710380973026, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 9025119034561300113, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -20782,7 +21094,7 @@ GameObject:
   - component: {fileID: 528122462}
   - component: {fileID: 528122464}
   - component: {fileID: 528122463}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21098,7 +21410,7 @@ GameObject:
   - component: {fileID: 540278819}
   - component: {fileID: 540278817}
   - component: {fileID: 540278818}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21240,7 +21552,7 @@ GameObject:
   - component: {fileID: 543953803}
   - component: {fileID: 543953801}
   - component: {fileID: 543953802}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21346,7 +21658,7 @@ GameObject:
   - component: {fileID: 544409653}
   - component: {fileID: 544409651}
   - component: {fileID: 544409652}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23270,7 +23582,7 @@ GameObject:
   - component: {fileID: 588843864}
   - component: {fileID: 588843866}
   - component: {fileID: 588843865}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23899,7 +24211,7 @@ GameObject:
   - component: {fileID: 633285243}
   - component: {fileID: 633285241}
   - component: {fileID: 633285242}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24251,7 +24563,7 @@ GameObject:
   - component: {fileID: 639122038}
   - component: {fileID: 639122040}
   - component: {fileID: 639122039}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24650,7 +24962,7 @@ GameObject:
   - component: {fileID: 645893001}
   - component: {fileID: 645892999}
   - component: {fileID: 645893000}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25662,7 +25974,7 @@ GameObject:
   - component: {fileID: 706263871}
   - component: {fileID: 706263873}
   - component: {fileID: 706263872}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26038,7 +26350,7 @@ GameObject:
   - component: {fileID: 713342544}
   - component: {fileID: 713342546}
   - component: {fileID: 713342545}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26436,7 +26748,7 @@ GameObject:
   - component: {fileID: 721466487}
   - component: {fileID: 721466485}
   - component: {fileID: 721466486}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26542,7 +26854,7 @@ GameObject:
   - component: {fileID: 721474269}
   - component: {fileID: 721474267}
   - component: {fileID: 721474268}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33516,7 +33828,7 @@ GameObject:
   - component: {fileID: 731222489}
   - component: {fileID: 731222491}
   - component: {fileID: 731222490}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33925,7 +34237,7 @@ GameObject:
   - component: {fileID: 759539820}
   - component: {fileID: 759539818}
   - component: {fileID: 759539819}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34063,7 +34375,7 @@ GameObject:
   - component: {fileID: 763353467}
   - component: {fileID: 763353465}
   - component: {fileID: 763353466}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34309,7 +34621,7 @@ GameObject:
   - component: {fileID: 770246956}
   - component: {fileID: 770246954}
   - component: {fileID: 770246955}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35136,7 +35448,7 @@ GameObject:
   - component: {fileID: 798930602}
   - component: {fileID: 798930604}
   - component: {fileID: 798930603}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35305,6 +35617,294 @@ Transform:
   m_Children: []
   m_Father: {fileID: 291385439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &805453782
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 805453786}
+  - component: {fileID: 805453785}
+  - component: {fileID: 805453784}
+  - component: {fileID: 805453783}
+  - component: {fileID: 805453788}
+  - component: {fileID: 805453787}
+  m_Layer: 0
+  m_Name: Bolsa
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!65 &805453783
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805453782}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &805453784
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805453782}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 3d66e92b1998afe4d99c40f0bb9059ca, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &805453785
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805453782}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &805453786
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805453782}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.704, y: 0.78899807, z: 1.547}
+  m_LocalScale: {x: 0.47, y: 0.52, z: 0.47}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2112796330}
+  - {fileID: 1168499836}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &805453787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805453782}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_InteractionManager: {fileID: 1599070439}
+  m_Colliders: []
+  m_InteractionLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_OnFirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnLastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnSelectCanceled:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnActivate:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnDeactivate:
+    m_PersistentCalls:
+      m_Calls: []
+  m_AttachTransform: {fileID: 2112796330}
+  m_SecondaryAttachTransform: {fileID: 0}
+  m_UseDynamicAttach: 0
+  m_MatchAttachPosition: 1
+  m_MatchAttachRotation: 1
+  m_SnapToColliderVolume: 1
+  m_ReinitializeDynamicAttachEverySingleGrab: 1
+  m_AttachEaseInTime: 0.15
+  m_MovementType: 2
+  m_VelocityDamping: 1
+  m_VelocityScale: 1
+  m_AngularVelocityDamping: 1
+  m_AngularVelocityScale: 1
+  m_TrackPosition: 1
+  m_SmoothPosition: 0
+  m_SmoothPositionAmount: 8
+  m_TightenPosition: 0.1
+  m_TrackRotation: 1
+  m_SmoothRotation: 0
+  m_SmoothRotationAmount: 8
+  m_TightenRotation: 0.1
+  m_TrackScale: 1
+  m_SmoothScale: 0
+  m_SmoothScaleAmount: 8
+  m_TightenScale: 0.1
+  m_ThrowOnDetach: 1
+  m_ThrowSmoothingDuration: 0.25
+  m_ThrowSmoothingCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  m_ThrowVelocityScale: 1.5
+  m_ThrowAngularVelocityScale: 1
+  m_ForceGravityOnDetach: 0
+  m_RetainTransformParent: 1
+  m_AttachPointCompatibilityMode: 0
+  m_StartingSingleGrabTransformers: []
+  m_StartingMultipleGrabTransformers: []
+  m_AddDefaultGrabTransformers: 1
+--- !u!54 &805453788
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805453782}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &807219913
 GameObject:
   m_ObjectHideFlags: 0
@@ -35518,7 +36118,7 @@ GameObject:
   - component: {fileID: 812514210}
   - component: {fileID: 812514208}
   - component: {fileID: 812514209}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36201,7 +36801,7 @@ GameObject:
   - component: {fileID: 814324002}
   - component: {fileID: 814324000}
   - component: {fileID: 814324001}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36836,37 +37436,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ebd446f594ed97f41817e5847fece222, type: 3}
   m_PrefabInstance: {fileID: 842436647}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &844665892
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 844665893}
-  m_Layer: 0
-  m_Name: Escalera
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &844665893
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 844665892}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.1548619, y: 0.78899807, z: 1.012104}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &848535021
 GameObject:
   m_ObjectHideFlags: 0
@@ -37138,7 +37707,7 @@ GameObject:
   - component: {fileID: 856949833}
   - component: {fileID: 856949835}
   - component: {fileID: 856949834}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37543,7 +38112,7 @@ GameObject:
   - component: {fileID: 890117751}
   - component: {fileID: 890117753}
   - component: {fileID: 890117752}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37755,7 +38324,7 @@ GameObject:
   - component: {fileID: 900346029}
   - component: {fileID: 900346031}
   - component: {fileID: 900346030}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38654,7 +39223,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 946921770}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d0229b90a9bcfd845ae2ba186c890ada, type: 3}
   m_Name: 
@@ -38878,7 +39447,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &968336973
 Transform:
   m_ObjectHideFlags: 0
@@ -39978,7 +40547,7 @@ GameObject:
   - component: {fileID: 1018826971}
   - component: {fileID: 1018826969}
   - component: {fileID: 1018826970}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40084,7 +40653,7 @@ GameObject:
   - component: {fileID: 1019879018}
   - component: {fileID: 1019879016}
   - component: {fileID: 1019879017}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41820,7 +42389,7 @@ GameObject:
   - component: {fileID: 1066997850}
   - component: {fileID: 1066997849}
   - component: {fileID: 1066997848}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Prism
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42703,7 +43272,7 @@ GameObject:
   - component: {fileID: 1080696205}
   - component: {fileID: 1080696203}
   - component: {fileID: 1080696204}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42915,7 +43484,7 @@ GameObject:
   - component: {fileID: 1087480027}
   - component: {fileID: 1087480025}
   - component: {fileID: 1087480026}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43481,7 +44050,7 @@ GameObject:
   - component: {fileID: 1096895134}
   - component: {fileID: 1096895132}
   - component: {fileID: 1096895133}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45650,7 +46219,7 @@ GameObject:
   - component: {fileID: 1136463178}
   - component: {fileID: 1136463180}
   - component: {fileID: 1136463179}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46117,7 +46686,7 @@ GameObject:
   - component: {fileID: 1160391843}
   - component: {fileID: 1160391841}
   - component: {fileID: 1160391842}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46211,6 +46780,126 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1160391839}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1168499835
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1168499836}
+  - component: {fileID: 1168499839}
+  - component: {fileID: 1168499838}
+  - component: {fileID: 1168499837}
+  - component: {fileID: 1168499840}
+  m_Layer: 0
+  m_Name: DEntro
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1168499836
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1168499835}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.099, z: 0}
+  m_LocalScale: {x: 0.81, y: 0.81, z: 0.81}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 805453786}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1168499837
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1168499835}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1168499838
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1168499835}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 00de468d3a7be16419366cdb72169538, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1168499839
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1168499835}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1168499840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1168499835}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4bedfc2b2a19d1488ca3cb127d1ebbe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  comidaPrefab: {fileID: 5469118007183549660, guid: 134e73c193f935a4e952d649b6ad68b4, type: 3}
+  spawnPosition: {fileID: 2112796330}
 --- !u!1 &1173625153
 GameObject:
   m_ObjectHideFlags: 0
@@ -46223,7 +46912,7 @@ GameObject:
   - component: {fileID: 1173625157}
   - component: {fileID: 1173625155}
   - component: {fileID: 1173625156}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46360,7 +47049,7 @@ GameObject:
   - component: {fileID: 1175385876}
   - component: {fileID: 1175385878}
   - component: {fileID: 1175385877}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46784,7 +47473,7 @@ GameObject:
   - component: {fileID: 1180493401}
   - component: {fileID: 1180493399}
   - component: {fileID: 1180493400}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46890,7 +47579,7 @@ GameObject:
   - component: {fileID: 1188314980}
   - component: {fileID: 1188314978}
   - component: {fileID: 1188314979}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47154,7 +47843,7 @@ GameObject:
   - component: {fileID: 1195396718}
   - component: {fileID: 1195396720}
   - component: {fileID: 1195396719}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48344,7 +49033,7 @@ GameObject:
   - component: {fileID: 1239317893}
   - component: {fileID: 1239317891}
   - component: {fileID: 1239317892}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48481,7 +49170,7 @@ GameObject:
   - component: {fileID: 1242407287}
   - component: {fileID: 1242407289}
   - component: {fileID: 1242407288}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48932,7 +49621,7 @@ GameObject:
   - component: {fileID: 1249746819}
   - component: {fileID: 1249746821}
   - component: {fileID: 1249746820}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49050,7 +49739,7 @@ GameObject:
   - component: {fileID: 1252689305}
   - component: {fileID: 1252689307}
   - component: {fileID: 1252689306}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49169,7 +49858,7 @@ GameObject:
   - component: {fileID: 1257994321}
   - component: {fileID: 1257994319}
   - component: {fileID: 1257994320}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50084,7 +50773,7 @@ GameObject:
   - component: {fileID: 1301027562}
   - component: {fileID: 1301027560}
   - component: {fileID: 1301027561}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50218,7 +50907,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1302365706}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: HandlesSet (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50597,7 +51286,7 @@ GameObject:
   - component: {fileID: 1318892810}
   - component: {fileID: 1318892812}
   - component: {fileID: 1318892811}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50715,7 +51404,7 @@ GameObject:
   - component: {fileID: 1325378010}
   - component: {fileID: 1325378012}
   - component: {fileID: 1325378011}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50874,7 +51563,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1342051128
 Transform:
   m_ObjectHideFlags: 0
@@ -50903,7 +51592,7 @@ GameObject:
   - component: {fileID: 1343780170}
   - component: {fileID: 1343780168}
   - component: {fileID: 1343780169}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51008,7 +51697,7 @@ GameObject:
   - component: {fileID: 1346988495}
   - component: {fileID: 1346988497}
   - component: {fileID: 1346988496}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51189,7 +51878,7 @@ GameObject:
   - component: {fileID: 1362008368}
   - component: {fileID: 1362008370}
   - component: {fileID: 1362008369}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51626,7 +52315,7 @@ GameObject:
   - component: {fileID: 1387020498}
   - component: {fileID: 1387020500}
   - component: {fileID: 1387020499}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51967,7 +52656,7 @@ GameObject:
   - component: {fileID: 1398914333}
   - component: {fileID: 1398914335}
   - component: {fileID: 1398914334}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52138,7 +52827,7 @@ GameObject:
   - component: {fileID: 1408261547}
   - component: {fileID: 1408261549}
   - component: {fileID: 1408261548}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52661,7 +53350,7 @@ GameObject:
   - component: {fileID: 1436489212}
   - component: {fileID: 1436489214}
   - component: {fileID: 1436489213}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52779,7 +53468,7 @@ GameObject:
   - component: {fileID: 1436511218}
   - component: {fileID: 1436511220}
   - component: {fileID: 1436511219}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53265,7 +53954,7 @@ GameObject:
   - component: {fileID: 1447476030}
   - component: {fileID: 1447476028}
   - component: {fileID: 1447476029}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53631,7 +54320,7 @@ GameObject:
   - component: {fileID: 1463988903}
   - component: {fileID: 1463988901}
   - component: {fileID: 1463988902}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53870,7 +54559,7 @@ GameObject:
   - component: {fileID: 1488777151}
   - component: {fileID: 1488777149}
   - component: {fileID: 1488777150}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54758,7 +55447,7 @@ GameObject:
   - component: {fileID: 1517937204}
   - component: {fileID: 1517937206}
   - component: {fileID: 1517937205}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54956,7 +55645,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1524688352}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: HandlesSet (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55091,7 +55780,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1531360425
 Transform:
   m_ObjectHideFlags: 0
@@ -57965,7 +58654,7 @@ GameObject:
   - component: {fileID: 1570239295}
   - component: {fileID: 1570239297}
   - component: {fileID: 1570239296}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -58191,7 +58880,7 @@ GameObject:
   - component: {fileID: 1573726453}
   - component: {fileID: 1573726451}
   - component: {fileID: 1573726452}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -58494,7 +59183,7 @@ GameObject:
   - component: {fileID: 1579290586}
   - component: {fileID: 1579290584}
   - component: {fileID: 1579290585}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -58876,7 +59565,7 @@ GameObject:
   - component: {fileID: 1607092770}
   - component: {fileID: 1607092768}
   - component: {fileID: 1607092769}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59326,7 +60015,7 @@ GameObject:
   - component: {fileID: 1626024878}
   - component: {fileID: 1626024876}
   - component: {fileID: 1626024877}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59542,6 +60231,7 @@ MonoBehaviour:
   machine: {fileID: 1887712124}
   fire: {fileID: 244624054}
   machineAnimator: {fileID: 1887712127}
+  box: {fileID: 946921770}
 --- !u!1 &1639701255
 GameObject:
   m_ObjectHideFlags: 0
@@ -60482,7 +61172,7 @@ GameObject:
   - component: {fileID: 1676032196}
   - component: {fileID: 1676032194}
   - component: {fileID: 1676032195}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60656,7 +61346,7 @@ GameObject:
   - component: {fileID: 1686979523}
   - component: {fileID: 1686979521}
   - component: {fileID: 1686979522}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60949,7 +61639,7 @@ GameObject:
   - component: {fileID: 1711287276}
   - component: {fileID: 1711287274}
   - component: {fileID: 1711287275}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -62887,7 +63577,7 @@ GameObject:
   - component: {fileID: 1780230341}
   - component: {fileID: 1780230343}
   - component: {fileID: 1780230342}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63139,7 +63829,7 @@ GameObject:
   - component: {fileID: 1780938809}
   - component: {fileID: 1780938807}
   - component: {fileID: 1780938808}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64358,7 +65048,7 @@ GameObject:
   - component: {fileID: 1796671023}
   - component: {fileID: 1796671025}
   - component: {fileID: 1796671024}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64476,7 +65166,7 @@ GameObject:
   - component: {fileID: 1798122178}
   - component: {fileID: 1798122180}
   - component: {fileID: 1798122179}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64800,7 +65490,7 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 112
   m_CollisionDetection: 0
 --- !u!65 &1806118234
 BoxCollider:
@@ -65222,7 +65912,7 @@ GameObject:
   - component: {fileID: 1834438994}
   - component: {fileID: 1834438996}
   - component: {fileID: 1834438995}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -65592,7 +66282,7 @@ GameObject:
   - component: {fileID: 1843172706}
   - component: {fileID: 1843172704}
   - component: {fileID: 1843172705}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -65823,7 +66513,7 @@ GameObject:
   - component: {fileID: 1877380663}
   - component: {fileID: 1877380665}
   - component: {fileID: 1877380664}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72145,7 +72835,7 @@ GameObject:
   - component: {fileID: 1982955043}
   - component: {fileID: 1982955045}
   - component: {fileID: 1982955044}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72296,7 +72986,7 @@ GameObject:
   - component: {fileID: 1986951442}
   - component: {fileID: 1986951440}
   - component: {fileID: 1986951441}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72829,7 +73519,7 @@ GameObject:
   - component: {fileID: 2015195308}
   - component: {fileID: 2015195306}
   - component: {fileID: 2015195307}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73763,7 +74453,7 @@ GameObject:
   - component: {fileID: 2056621300}
   - component: {fileID: 2056621302}
   - component: {fileID: 2056621301}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74883,6 +75573,37 @@ Transform:
   - {fileID: 2083660038}
   m_Father: {fileID: 185838946}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2112796329
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2112796330}
+  m_Layer: 0
+  m_Name: Attach
+  m_TagString: Untagged
+  m_Icon: {fileID: -5397416234189338067, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2112796330
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2112796329}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.398, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 805453786}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2122375010
 GameObject:
   m_ObjectHideFlags: 0
@@ -75027,7 +75748,7 @@ GameObject:
   - component: {fileID: 2123289584}
   - component: {fileID: 2123289586}
   - component: {fileID: 2123289585}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75174,7 +75895,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2130785571}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: HandlesSet (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75219,7 +75940,7 @@ GameObject:
   - component: {fileID: 2131850712}
   - component: {fileID: 2131850714}
   - component: {fileID: 2131850713}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Color Affordance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75370,7 +76091,7 @@ GameObject:
   - component: {fileID: 2133959173}
   - component: {fileID: 2133959171}
   - component: {fileID: 2133959172}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Sphere (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76025,7 +76746,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &6633116308546089080
 Transform:
   m_ObjectHideFlags: 0
@@ -76210,9 +76931,9 @@ SceneRoots:
   - {fileID: 1628111863}
   - {fileID: 962525928}
   - {fileID: 722890328}
-  - {fileID: 844665893}
   - {fileID: 347614660}
   - {fileID: 1821800109}
   - {fileID: 178312263}
   - {fileID: 1083596951}
   - {fileID: 527431317}
+  - {fileID: 805453786}
