@@ -1,17 +1,19 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class BringAkerBack : MonoBehaviour
 {
     [SerializeField] GameObject aker;
-    [SerializeField] GameObject akerBeltz;
-    [SerializeField] GameObject nightObjects;
+    [SerializeField] GameObject rebañoNocheBien;
+    [SerializeField] GameObject rebañoNocheMal;
+    [SerializeField] Transform posicionAker;
 
     // Start is called before the first frame update
     void Start()
     {
-        
+        posicionAker.position = this.gameObject.transform.position;
     }
 
     // Update is called once per frame
@@ -25,5 +27,18 @@ public class BringAkerBack : MonoBehaviour
         //animación para aker moverse al centro.
         //añadir a akerbeltz a los objetos de noche
         //desactivar el script tras X segundos?
+
+        print(other.name);
+
+        if(other.tag=="Character")
+        {
+            aker.transform.position = posicionAker.position; //cambiar a que se mueva hacia la dirección
+
+            rebañoNocheBien.SetActive(true);
+            rebañoNocheMal.SetActive(false);
+
+            //eliminar script tras completar?
+        }
     }
+
 }

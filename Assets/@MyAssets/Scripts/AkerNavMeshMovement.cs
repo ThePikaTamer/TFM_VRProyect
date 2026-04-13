@@ -6,29 +6,56 @@ using UnityEngine.XR.Interaction.Toolkit;
 
 public class AkerNavMeshMovement : MonoBehaviour
 {
-    public NavMeshAgent agent;
-    public XRGrabInteractable cuernoIzquierdo;
-    public XRGrabInteractable cuernoDerecho;
+    [Header("Settings")]
+    [SerializeField] private float followSpeed = 10f; // Suavizado del movimiento
+    [SerializeField] private bool lockYAxis = true;   // Interruptor para bloquear el eje Y
 
-    // Start is called before the first frame update
+    private IXRSelectInteractor activeInteractor;
+    private Transform hornBeingHeld;
+    private Vector3 offset;
+    private float initialYPosition; // Para guardar la altura inicial del suelo
+
     void Start()
     {
-        
+        // Guardamos la altura inicial del personaje al empezar el juego
+        initialYPosition = transform.position.y;
     }
 
-    // Update is called once per frame
+    public void OnHornGrabbed(SelectEnterEventArgs args)
+    {
+        activeInteractor = args.interactorObject;
+        hornBeingHeld = args.interactableObject.transform;
+
+        // El offset ahora lo calculamos ignorando la Y si queremos que sea estricto
+        offset = transform.position - hornBeingHeld.position;
+    }
+
+    public void OnHornReleased(SelectExitEventArgs args)
+    {
+        activeInteractor = null;
+        hornBeingHeld = null;
+    }
+
     void Update()
     {
-        // Verificamos si alguno de los dos cuernos está siendo agarrado
-        if (cuernoIzquierdo.isSelected || cuernoDerecho.isSelected)
+        if (activeInteractor != null && hornBeingHeld != null)
         {
-            // Determinamos cuál mano tiene el control (o un promedio de ambas)
-            Vector3 posicionMano = cuernoIzquierdo.isSelected ?
-                cuernoIzquierdo.interactorsSelecting[0].transform.position :
-                cuernoDerecho.interactorsSelecting[0].transform.position;
-
-            // Le decimos al NavMesh que se mueva hacia donde está la mano
-            agent.SetDestination(posicionMano);
+            MoveCharacter();
         }
+    }
+
+    private void MoveCharacter()
+    {
+        // 1. Calculamos la posición deseada basada en la mano y el offset
+        Vector3 targetPosition = activeInteractor.transform.position + offset;
+
+        // 2. Si la restricción está activa, forzamos la Y a la altura inicial
+        if (lockYAxis)
+        {
+            targetPosition.y = initialYPosition;
+        }
+
+        // 3. Aplicamos el movimiento suave
+        transform.position = Vector3.Lerp(transform.position, targetPosition, Time.deltaTime * followSpeed);
     }
 }
