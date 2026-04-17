@@ -22,12 +22,22 @@ public class SpawnComidaBolsa : MonoBehaviour
 
     private bool bolsaEstaAgarrada = false;
 
-    // Crea estos dos métodos públicos
-    public void SetBolsaAgarrada(bool estado)
+    // Modifica el método para recibir el interactor que interactúa con la bolsa
+    public void SetBolsaAgarrada(SelectEnterEventArgs args)
     {
-        bolsaEstaAgarrada = estado;
-        // Opcional: Si quieres que la mano que sale de la bolsa se limpie al soltarla
-        if (!estado) interactorDentro = null;
+        // Comprobamos si el interactor es una "mano" (Direct Interactor)
+        // Si es un Socket, esto será null y 'bolsaEstaAgarrada' seguirá siendo false
+        if (args.interactorObject is XRDirectInteractor)
+        {
+            bolsaEstaAgarrada = true;
+        }
+    }
+
+    public void SetBolsaSoltada(SelectExitEventArgs args)
+    {
+        // Al soltarlo, sea lo que sea, desactivamos el estado
+        bolsaEstaAgarrada = false;
+        interactorDentro = null;
     }
 
     private void OnEnable()
@@ -69,11 +79,15 @@ public class SpawnComidaBolsa : MonoBehaviour
     // Se llama automáticamente cuando pulsas cualquiera de los gatillos
     private void IntentarSpawn(InputAction.CallbackContext context)
     {
-        // Solo spawneamos si la bolsa está agarrada por UNA mano 
-        // Y hay OTRA mano dentro de la bolsa
+        // Solo spawneamos si la bolsa está en una MANO y la mano que quiere sacar comida NO es la misma que sostiene la bolsa
         if (bolsaEstaAgarrada && interactorDentro != null && !interactorDentro.hasSelection)
         {
-            SpawnAndAttach(interactorDentro);
+            // Obtenemos quién sostiene la bolsa actualmente
+            var grabInteractable = GetComponentInParent<XRGrabInteractable>();
+            if (grabInteractable.interactorsSelecting[0] != (IXRSelectInteractor)interactorDentro)
+            {
+                SpawnAndAttach(interactorDentro);
+            }
         }
     }
 

@@ -6631,7 +6631,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &178312262
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35719,8 +35719,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -2.704, y: 0.78899807, z: 1.547}
-  m_LocalScale: {x: 0.47, y: 0.52, z: 0.47}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.15, y: 0.16595745, z: 0.15}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 2112796330}
   - {fileID: 1168499836}
@@ -35781,7 +35781,7 @@ MonoBehaviour:
       - m_Target: {fileID: 1168499840}
         m_TargetAssemblyTypeName: SpawnComidaBolsa, Assembly-CSharp
         m_MethodName: SetBolsaAgarrada
-        m_Mode: 6
+        m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -35795,8 +35795,8 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1168499840}
         m_TargetAssemblyTypeName: SpawnComidaBolsa, Assembly-CSharp
-        m_MethodName: SetBolsaAgarrada
-        m_Mode: 6
+        m_MethodName: SetBolsaSoltada
+        m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -46835,8 +46835,8 @@ Transform:
   m_GameObject: {fileID: 1168499835}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.099, z: 0}
-  m_LocalScale: {x: 0.81, y: 0.81, z: 0.81}
+  m_LocalPosition: {x: 0, y: 0.209, z: 0}
+  m_LocalScale: {x: 0.61, y: 0.61, z: 0.61}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 805453786}
