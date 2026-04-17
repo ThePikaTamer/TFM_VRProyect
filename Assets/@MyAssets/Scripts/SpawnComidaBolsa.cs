@@ -19,8 +19,10 @@ public class SpawnComidaBolsa : MonoBehaviour
     // Guardamos qué mano está dentro de la bolsa en ese momento
     private XRDirectInteractor interactorDentro = null;
 
-
     private bool bolsaEstaAgarrada = false;
+
+    //para que aker se mueva
+    [SerializeField] private AkerNavMeshMovement scriptMovimientoPersonaje;
 
     // Modifica el método para recibir el interactor que interactúa con la bolsa
     public void SetBolsaAgarrada(SelectEnterEventArgs args)
@@ -95,7 +97,13 @@ public class SpawnComidaBolsa : MonoBehaviour
     {
         // 1. Instanciar el objeto
         GameObject nuevoObjeto = Instantiate(objetoAPrevisualizar, interactor.transform.position, interactor.transform.rotation);
-
+        
+        // Avisamos al personaje del nuevo objetivo
+        if (scriptMovimientoPersonaje != null)
+        {
+            scriptMovimientoPersonaje.EstablecerObjetivo(nuevoObjeto);
+        }
+        
         // 2. Obtener el componente grabable
         IXRSelectInteractable interactable = nuevoObjeto.GetComponent<IXRSelectInteractable>();
 
@@ -106,11 +114,13 @@ public class SpawnComidaBolsa : MonoBehaviour
         }
 
         // 4. Lógica de limpieza de tu lista
+        listaObjetoComida.RemoveAll(item => item == null);
         listaObjetoComida.Add(nuevoObjeto);
         if (listaObjetoComida.Count > 10)
         {
             Destroy(listaObjetoComida[0].gameObject);
             listaObjetoComida.RemoveAt(0);
         }
+
     }
 }

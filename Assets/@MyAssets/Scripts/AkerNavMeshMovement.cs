@@ -6,56 +6,89 @@ using UnityEngine.XR.Interaction.Toolkit;
 
 public class AkerNavMeshMovement : MonoBehaviour
 {
-    [Header("Settings")]
-    [SerializeField] private float followSpeed = 10f; // Suavizado del movimiento
-    [SerializeField] private bool lockYAxis = true;   // Interruptor para bloquear el eje Y
+    private NavMeshAgent agent;
 
-    private IXRSelectInteractor activeInteractor;
-    private Transform hornBeingHeld;
-    private Vector3 offset;
-    private float initialYPosition; // Para guardar la altura inicial del suelo
+    //posiciones
+    public Transform originalPos;
+    public GameObject comidaActual;
 
+    //velocidades
+    [SerializeField] private float velocidadHaciaComida = 5f;
+    [SerializeField] private float velocidadRetorno = 2f;
+
+    //Detección
+    [SerializeField] private float radioDeteccion = 7f; // Solo ve la comida si está a esta distancia
+    [SerializeField] private float distanciaParaComer = 1.2f; // Distancia a la que se considera que se la come
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        // Guardamos la altura inicial del personaje al empezar el juego
-        initialYPosition = transform.position.y;
+        agent = GetComponent<NavMeshAgent>();
+        if (originalPos == null)
+        {
+            // Si no asignaste una, crea una posición actual como original
+            GameObject objeto = new GameObject("Aker_Home_Pos");
+            objeto.transform.position = transform.position;
+            originalPos = objeto.transform;
+        }
     }
 
-    public void OnHornGrabbed(SelectEnterEventArgs args)
-    {
-        activeInteractor = args.interactorObject;
-        hornBeingHeld = args.interactableObject.transform;
-
-        // El offset ahora lo calculamos ignorando la Y si queremos que sea estricto
-        offset = transform.position - hornBeingHeld.position;
-    }
-
-    public void OnHornReleased(SelectExitEventArgs args)
-    {
-        activeInteractor = null;
-        hornBeingHeld = null;
-    }
-
+    // Update is called once per frame
     void Update()
     {
-        if (activeInteractor != null && hornBeingHeld != null)
+        if (comidaActual != null)
         {
-            MoveCharacter();
+            float distanciaAComida = Vector3.Distance(transform.position, comidaActual.transform.position);
+
+            // 1. Comprobar si está en el radio de visión
+            if (distanciaAComida <= radioDeteccion)
+            {
+                PerseguirComida(distanciaAComida);
+            }
+            else
+            {
+                // Si la comida existe pero está muy lejos, Aker se rinde y vuelve
+                VolverACasa();
+            }
+        }
+        else
+        {
+            // 2. Si no hay comida en el mundo, volver a la posición original
+            VolverACasa();
+        }
+    }
+    private void PerseguirComida(float distancia)
+    {
+        agent.speed = velocidadHaciaComida;
+        agent.destination = comidaActual.transform.position;
+
+        // 3. ¿Ha llegado ya a la comida?
+        if (distancia <= distanciaParaComer)
+        {
+            Comer();
         }
     }
 
-    private void MoveCharacter()
+    private void VolverACasa()
     {
-        // 1. Calculamos la posición deseada basada en la mano y el offset
-        Vector3 targetPosition = activeInteractor.transform.position + offset;
+        agent.speed = velocidadRetorno;
+        agent.destination = originalPos.position;
+    }
 
-        // 2. Si la restricción está activa, forzamos la Y a la altura inicial
-        if (lockYAxis)
-        {
-            targetPosition.y = initialYPosition;
-        }
+    private void Comer()
+    {
+        Debug.Log("Aker se ha comido la comida!");
+        Destroy(comidaActual);
+        comidaActual = null; // Al ser null, en el siguiente frame el Update irá a VolverACasa
 
-        // 3. Aplicamos el movimiento suave
-        transform.position = Vector3.Lerp(transform.position, targetPosition, Time.deltaTime * followSpeed);
+        // Aquí podrías añadir un sonido de masticar o una animación
+    }
+
+    // Este método lo sigue llamando tu Bolsa al spawnear
+    public void EstablecerObjetivo(GameObject nuevaComida)
+    {
+        // Solo aceptamos la nueva comida si no estamos persiguiendo una ya
+        // o si queremos que siempre priorice la última que aparezca
+        comidaActual = nuevaComida;
     }
 }

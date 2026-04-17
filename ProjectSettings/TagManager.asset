@@ -8,6 +8,7 @@ TagManager:
   - NightZone
   - throwable
   - Character
+  - Comida
   layers:
   - Default
   - TransparentFX

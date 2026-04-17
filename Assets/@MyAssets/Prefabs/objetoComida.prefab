@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 780202771557408451}
   m_Layer: 0
   m_Name: objetoComida
-  m_TagString: Untagged
+  m_TagString: Comida
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

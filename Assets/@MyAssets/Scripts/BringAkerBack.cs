@@ -32,6 +32,7 @@ public class BringAkerBack : MonoBehaviour
 
         if(other.tag=="Character")
         {
+            aker.GetComponent<AkerNavMeshMovement>().enabled = false;
             aker.transform.position = posicionAker.position; //cambiar a que se mueva hacia la dirección
 
             rebañoNocheBien.SetActive(true);
