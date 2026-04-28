@@ -72,12 +72,6 @@ public class LamiaStaticEfect : MonoBehaviour
         jugador.position = puntoDeInicio.position;
         jugador.rotation = puntoDeInicio.rotation;
 
-        // Opcional: Si usas CharacterController en tu VR Rig, a veces hay que desactivarlo un milisegundo
-        // antes de moverlo para que no anule el movimiento:
-        // var controller = jugador.GetComponent<CharacterController>();
-        // if(controller) controller.enabled = false;
-        // jugador.position = puntoDeInicio.position;
-        // if(controller) controller.enabled = true;
 
         // Limpiamos los efectos visuales al instante para que no parpadeen al aparecer en el inicio
         ActualizarOpacidad(planoEstatica, 0f);

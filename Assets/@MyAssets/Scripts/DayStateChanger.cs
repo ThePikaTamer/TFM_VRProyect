@@ -16,6 +16,8 @@ public class DayStateChanger : MonoBehaviour
     [SerializeField] GameObject lightSlider; //UI
     [SerializeField] GameObject player;
 
+    [SerializeField] Light luzEntorno;
+
     public bool isNight = false;
     //bool isChangingWorld = false;
 
