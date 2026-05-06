@@ -5,19 +5,19 @@ using UnityEngine.UI;
 
 public class FillBottleSistem : MonoBehaviour
 {
-    [SerializeField] Slider fillSlider;
+    [SerializeField] public Slider fillSlider;
     [SerializeField] float currentWater;
-    [SerializeField] float maxWater;
+    [SerializeField] float maxWater = 5f;
 
-    public ParticleSystem waterParticles;
-
+    private bool isFull = false;
     public bool correctDrink;
 
     // Start is called before the first frame update
     void Start()
     {
-        maxWater = 5;
         currentWater = 0;
+        fillSlider.maxValue = maxWater;
+        fillSlider.value = 0;
         correctDrink = false;
     }
 
@@ -30,29 +30,28 @@ public class FillBottleSistem : MonoBehaviour
 
     private void OnParticleCollision(GameObject other)
     {
-        if (other.tag == "Water")
+        Debug.Log("He chocado con algo llamado: " + other.name + " que tiene el Tag: " + other.tag);
+
+        if (isFull) return; // Si ya está lleno, no procesamos más
+
+        if (other.CompareTag("Water") || other.CompareTag("Wine"))
         {
-            currentWater++;
+            // Aumentamos el líquido (puedes usar un valor menor a 1 si se llena muy rápido)
+            currentWater += 0.1f;
             fillSlider.value = currentWater;
 
             if (currentWater >= maxWater)
             {
-                currentWater = fillSlider.maxValue;
-                this.gameObject.GetComponent<FillBottleSistem>().enabled = false;
-                correctDrink = false;
-            }
-        }
+                currentWater = maxWater;
+                isFull = true;
 
-        if (other.tag == "Wine")
-        {
-            currentWater++;
-            fillSlider.value = currentWater;
+                // Determinamos si es la bebida correcta
+                correctDrink = other.CompareTag("Wine");
 
-            if (currentWater >= maxWater)
-            {
-                currentWater = fillSlider.maxValue;
-                this.gameObject.GetComponent<FillBottleSistem>().enabled = false;
-                correctDrink=true;
+                Debug.Log("Botella llena. ¿Es correcto?: " + correctDrink);
+
+                // En lugar de desactivar el script, usamos el bool isFull
+                // o puedes desactivarlo así: this.enabled = false;
             }
         }
     }

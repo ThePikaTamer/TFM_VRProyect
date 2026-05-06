@@ -1,0 +1,114 @@
+using System.Collections;
+using UnityEngine;
+using UnityEngine.XR.Interaction.Toolkit;
+
+public class CheckCorrectDrink : MonoBehaviour
+{
+    [Header("Referencias")]
+    public XRSocketInteractor socket;
+    public GameObject successPrefab;
+    public GameObject bottlePrefab;
+    public Transform spawnPoint;
+
+    [Header("Configuración")]
+    public float throwForce = 5f;
+    public float upwardModifier = 1.5f;
+    public float socketCooldown = 3f; // Tiempo que el socket se apaga
+
+    private bool isProcessing = false;
+
+    private void OnEnable() => socket.selectEntered.AddListener(OnBottlePlaced);
+    private void OnDisable() => socket.selectEntered.RemoveListener(OnBottlePlaced);
+
+    private void OnBottlePlaced(SelectEnterEventArgs args)
+    {
+        if (isProcessing) return;
+
+        FillBottleSistem bottleScript = args.interactableObject.transform.GetComponent<FillBottleSistem>();
+        if (bottleScript != null)
+        {
+            StartCoroutine(EvaluateBottle(bottleScript));
+        }
+    }
+
+    IEnumerator EvaluateBottle(FillBottleSistem bottle)
+    {
+        isProcessing = true;
+        yield return new WaitForSeconds(2f);
+
+        if (bottle == null) { isProcessing = false; yield break; }
+
+        bool isFull = bottle.fillSlider.value >= bottle.fillSlider.maxValue;
+
+        if (!isFull)
+        {
+            // CASO 1: Está vacía, la devolvemos lanzándola
+            ReturnSameBottle(bottle.gameObject);
+        }
+        else
+        {
+            if (bottle.correctDrink)
+            {
+                // CASO 2: Correcto, damos premio
+                GiveReward(bottle.gameObject);
+            }
+            else
+            {
+                // CASO 3: Incorrecto, spawneamos una nueva sin lanzar
+                ReplaceWithNewBottle(bottle.gameObject);
+            }
+        }
+
+        // Esperamos el cooldown antes de permitir que el socket acepte otra botella
+        yield return new WaitForSeconds(socketCooldown);
+        isProcessing = false;
+        socket.socketActive = true; // Reactivamos el socket
+    }
+
+    void ReturnSameBottle(GameObject bottle)
+    {
+        Debug.Log("Lanzando botella de vuelta...");
+
+        // 1. Desactivar el socket para que no la atrape al soltarla
+        socket.socketActive = false;
+
+        // 2. Forzar la salida del objeto
+        socket.interactionManager.SelectExit(socket, (IXRSelectInteractable)bottle.GetComponent<XRGrabInteractable>());
+
+        // 3. Aplicar fuerza
+        LaunchObject(bottle);
+    }
+
+    void ReplaceWithNewBottle(GameObject oldBottle)
+    {
+        Debug.Log("Dando botella nueva (sin lanzar)...");
+
+        socket.socketActive = false;
+        Destroy(oldBottle);
+
+        // Simplemente aparece en el spawnPoint, la física hará que caiga al suelo suavemente
+        // o se quede ahí para que el jugador la coja.
+        Instantiate(bottlePrefab, spawnPoint.position, spawnPoint.rotation);
+    }
+
+    void GiveReward(GameObject bottle)
+    {
+        socket.socketActive = false;
+        Destroy(bottle);
+        Instantiate(successPrefab, spawnPoint.position, spawnPoint.rotation);
+    }
+
+    void LaunchObject(GameObject obj)
+    {
+        Rigidbody rb = obj.GetComponent<Rigidbody>();
+        if (rb != null)
+        {
+            // Limpiamos velocidades previas para que el lanzamiento sea limpio
+            rb.velocity = Vector3.zero;
+            rb.angularVelocity = Vector3.zero;
+
+            Vector3 forceDirection = (spawnPoint.forward * throwForce) + (Vector3.up * upwardModifier);
+            rb.AddForce(forceDirection, ForceMode.Impulse);
+        }
+    }
+}

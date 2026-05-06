@@ -9,6 +9,8 @@ public class BringAkerBack : MonoBehaviour
     [SerializeField] GameObject rebañoNocheBien;
     [SerializeField] GameObject rebañoNocheMal;
     [SerializeField] Transform posicionAker;
+    [SerializeField] GameObject pinturaAker;
+    [SerializeField] GameObject pinturaAkerBeltz;
 
     // Start is called before the first frame update
     void Start()
@@ -38,7 +40,12 @@ public class BringAkerBack : MonoBehaviour
             rebañoNocheBien.SetActive(true);
             rebañoNocheMal.SetActive(false);
 
+            pinturaAker.SetActive(false);
+            pinturaAkerBeltz.SetActive(true);
+
             //eliminar script tras completar?
+
+            this.enabled = false;
         }
     }
 

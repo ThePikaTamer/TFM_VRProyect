@@ -91,4 +91,32 @@ public class AkerNavMeshMovement : MonoBehaviour
         // o si queremos que siempre priorice la última que aparezca
         comidaActual = nuevaComida;
     }
+
+    // Añade esto a tu primer script
+    public void IrAPosicionFinalYRetirarse(Vector3 destino)
+    {
+        // Limpiamos la comida para que no intente perseguir nada más
+        comidaActual = null;
+
+        // Configuramos el destino
+        agent.speed = velocidadRetorno; // O la velocidad que prefieras para este momento
+        agent.destination = destino;
+
+        // Iniciamos una rutina para desactivar el movimiento solo cuando llegue
+        StartCoroutine(CheckSiHaLlegado());
+    }
+
+    private IEnumerator CheckSiHaLlegado()
+    {
+        // Esperamos a que el agente esté cerca del destino final
+        while (agent.pathPending || agent.remainingDistance > 0.5f)
+        {
+            yield return null;
+        }
+
+        // Una vez llega, desactivamos el script o el agente
+        Debug.Log("Aker ha llegado a su posición final");
+        agent.isStopped = true;
+        this.enabled = false;
+    }
 }
