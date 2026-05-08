@@ -30,7 +30,7 @@ public class FillBottleSistem : MonoBehaviour
 
     private void OnParticleCollision(GameObject other)
     {
-        Debug.Log("He chocado con algo llamado: " + other.name + " que tiene el Tag: " + other.tag);
+        //Debug.Log("He chocado con algo llamado: " + other.name + " que tiene el Tag: " + other.tag);
 
         if (isFull) return; // Si ya está lleno, no procesamos más
 
@@ -48,7 +48,7 @@ public class FillBottleSistem : MonoBehaviour
                 // Determinamos si es la bebida correcta
                 correctDrink = other.CompareTag("Wine");
 
-                Debug.Log("Botella llena. ¿Es correcto?: " + correctDrink);
+                //Debug.Log("Botella llena. ¿Es correcto?: " + correctDrink);
 
                 // En lugar de desactivar el script, usamos el bool isFull
                 // o puedes desactivarlo así: this.enabled = false;

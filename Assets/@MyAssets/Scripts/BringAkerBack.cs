@@ -30,7 +30,7 @@ public class BringAkerBack : MonoBehaviour
         //añadir a akerbeltz a los objetos de noche
         //desactivar el script tras X segundos?
 
-        print(other.name);
+        //print(other.name);
 
         if(other.tag=="Character")
         {

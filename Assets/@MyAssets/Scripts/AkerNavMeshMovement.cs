@@ -77,7 +77,7 @@ public class AkerNavMeshMovement : MonoBehaviour
 
     private void Comer()
     {
-        Debug.Log("Aker se ha comido la comida!");
+        //Debug.Log("Aker se ha comido la comida!");
         Destroy(comidaActual);
         comidaActual = null; // Al ser null, en el siguiente frame el Update irá a VolverACasa
 
@@ -115,7 +115,7 @@ public class AkerNavMeshMovement : MonoBehaviour
         }
 
         // Una vez llega, desactivamos el script o el agente
-        Debug.Log("Aker ha llegado a su posición final");
+        //Debug.Log("Aker ha llegado a su posición final");
         agent.isStopped = true;
         this.enabled = false;
     }

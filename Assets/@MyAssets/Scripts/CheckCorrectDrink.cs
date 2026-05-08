@@ -67,7 +67,7 @@ public class CheckCorrectDrink : MonoBehaviour
 
     void ReturnSameBottle(GameObject bottle)
     {
-        Debug.Log("Lanzando botella de vuelta...");
+        Debug.Log("La botella no está llena, te la devuelvo.");
 
         // 1. Desactivar el socket para que no la atrape al soltarla
         socket.socketActive = false;
@@ -81,7 +81,7 @@ public class CheckCorrectDrink : MonoBehaviour
 
     void ReplaceWithNewBottle(GameObject oldBottle)
     {
-        Debug.Log("Dando botella nueva (sin lanzar)...");
+        Debug.Log("Esta no es la bebida que necesito, vuelve a intentarlo");
 
         socket.socketActive = false;
         Destroy(oldBottle);
@@ -93,6 +93,8 @@ public class CheckCorrectDrink : MonoBehaviour
 
     void GiveReward(GameObject bottle)
     {
+        Debug.Log("Ederki, auxe bai edari ona da.");
+
         socket.socketActive = false;
         Destroy(bottle);
         Instantiate(successPrefab, spawnPoint.position, spawnPoint.rotation);
