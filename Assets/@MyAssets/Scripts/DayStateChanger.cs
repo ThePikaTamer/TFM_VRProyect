@@ -16,7 +16,14 @@ public class DayStateChanger : MonoBehaviour
     [SerializeField] GameObject lightSlider; //UI
     [SerializeField] GameObject player;
 
+    [Header("Configuración de Iluminación")]
     [SerializeField] Light luzEntorno;
+    [SerializeField] Material skyboxDia;
+    [SerializeField] Material skyboxNoche;
+
+    // Colores definidos (puedes ajustarlos desde el inspector también)
+    private Color colorDia = new Color32(255, 244, 214, 255);
+    private Color colorNoche = new Color32(103, 115, 162, 255);
 
     public bool isNight = false;
     //bool isChangingWorld = false;
@@ -90,5 +97,24 @@ public class DayStateChanger : MonoBehaviour
         // Mundos
         nightWorld.SetActive(isNight);
         dayWorld.SetActive(!isNight);
+
+        // 2. Cambiar color de la luz
+        if (luzEntorno != null)
+        {
+            luzEntorno.color = isNight ? colorNoche : colorDia;
+        }
+
+        // 3. Cambiar el Skybox
+        if (isNight && skyboxNoche != null)
+        {
+            RenderSettings.skybox = skyboxNoche;
+        }
+        else if (!isNight && skyboxDia != null)
+        {
+            RenderSettings.skybox = skyboxDia;
+        }
+
+        // 4. Forzar a Unity a actualizar la iluminación ambiental (opcional pero recomendado)
+        DynamicGI.UpdateEnvironment();
     }
 }
