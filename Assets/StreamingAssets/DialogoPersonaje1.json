@@ -1,0 +1,41 @@
+{
+  "dialogosNormales": [
+    {
+      "condicion": 0,
+      "lineas": [
+        "Hola, forastero.",
+        "Necesito que me traigas el amuleto antiguo."
+      ]
+    },
+    {
+      "condicion": 1,
+      "lineas": [
+        "Ya tienes el amuleto, ahora déjame en paz.",
+        "Mi trabajo aquí ha terminado."
+      ]
+    }
+  ],
+  "dialogosEspeciales": [
+    {
+      "clave": "incompleto",
+      "lineas": [
+        "Esto es un amuleto, sí...",
+        "¡Pero le falta la gema central! Búscala."
+      ]
+    },
+    {
+      "clave": "incorrecto",
+      "lineas": [
+        "¿Qué se supone que haga con esta basura?",
+        "Tráeme el amuleto real."
+      ]
+    },
+    {
+      "clave": "correcto",
+      "lineas": [
+        "¡Increíble! Está en perfecto estado.",
+        "Te lo agradezco mucho. Aquí tienes tu recompensa."
+      ]
+    }
+  ]
+}
