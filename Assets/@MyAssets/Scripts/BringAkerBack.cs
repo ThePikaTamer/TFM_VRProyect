@@ -12,6 +12,8 @@ public class BringAkerBack : MonoBehaviour
     [SerializeField] GameObject pinturaAker;
     [SerializeField] GameObject pinturaAkerBeltz;
 
+    public ProgressionManager progression;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -36,6 +38,7 @@ public class BringAkerBack : MonoBehaviour
         {
             aker.GetComponent<AkerNavMeshMovement>().enabled = false;
             aker.transform.position = posicionAker.position; //cambiar a que se mueva hacia la dirección
+            progression.estadoActual = 4;
 
             rebañoNocheBien.SetActive(true);
             rebañoNocheMal.SetActive(false);

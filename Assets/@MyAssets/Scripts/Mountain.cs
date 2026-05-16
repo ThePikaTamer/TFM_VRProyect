@@ -5,6 +5,7 @@ using UnityEngine;
 public class Mountain : MonoBehaviour
 {
     [SerializeField] GameObject ramp;
+    public ProgressionManager progression;
 
     // Start is called before the first frame update
     void Start()
@@ -22,6 +23,7 @@ public class Mountain : MonoBehaviour
     {
         if (other.tag == "Player")
         {
+            progression.estadoActual = 3;
             ramp.SetActive(false);
         }
     }

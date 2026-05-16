@@ -1,0 +1,49 @@
+{
+  "dialogosNormales": [
+    {
+      "condicion": 4,
+      "lineas": [
+        "Necesito llevar algo para beber para el Akelarre pero como podrás ver,",
+        "no puedo moverme de aquí,",
+        "las ovejas necesitan que las proteja de los peligros de la noche.",
+        "Toma esta botella, rellénala.",
+        "Te daré un objeto muy valioso si consigues traer una bebida adecuada a cambio."
+      ]
+    },
+    {
+      "condicion": 5,
+      "lineas": [
+        "¿Has traido algo?."
+      ]
+    },
+    {
+      "condicion": 6,
+      "lineas": [
+        "Mi trabajo aquí ha terminado."
+      ]
+    }
+  ],
+  "dialogosEspeciales": [
+    {
+      "clave": "incompleto",
+      "lineas": [
+        "Rellena la botella hasta el final."
+      ]
+    },
+    {
+      "clave": "incorrecto",
+      "lineas": [
+        "Esta no es la bebida que necesito",
+        "Vuelve a intentarlo."
+      ]
+    },
+    {
+      "clave": "correcto",
+      "lineas": [
+        "Gracias por la bebida, y encima es txakolí.",
+        "Muchas gracias.",
+        "Te daré el objeto prometido, hasta más ver."
+      ]
+    }
+  ]
+}

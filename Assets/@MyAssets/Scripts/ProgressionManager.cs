@@ -20,4 +20,9 @@ public class ProgressionManager : MonoBehaviour
     {
         
     }
+
+    public void setEstadoActual(int num)
+    {
+        estadoActual = num;
+    }
 }

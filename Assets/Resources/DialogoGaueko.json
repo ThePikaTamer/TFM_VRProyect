@@ -1,0 +1,49 @@
+{
+  "dialogosNormales": [
+    {
+      "condicion": 0,
+      "lineas": [
+        "Hola, hijo del día y la noche.",
+        "Para salir de aquí necesitaras las 4 piezas de la llave.",
+        "Aquí tienes la primera, busca las otras."
+      ]
+    },
+    {
+      "condicion": 1,
+      "lineas": [
+        "Recuerda que puedes cambiar entre el día y la noche.",
+        "Las cosas pueden cambiar de un estado a otro.",
+        "Si no sabes por dónde avanzar cambia al otro estado."
+      ]
+    },
+    {
+      "condicion": 2,
+      "lineas": [
+        "He escuchado un rebaño de ovejas al otro lado de la puerta,",
+        "se dice que los machos cabríos negros las pueden proteger."
+      ]
+    },
+    {
+      "condicion": 3,
+      "lineas": [
+        "¿Has encontrado al macho cabrío?",
+        "Tendrás que atraerlo de alguna forma al centro del rebaño."
+      ]
+    },
+    {
+      "condicion": 4,
+      "lineas": [
+        "Recuerda cambiar entre el día y la noche.",
+        "E interactuar con los cambios."
+      ]
+    },
+    {
+      "condicion": 5,
+      "lineas": [
+        "¿Akerbeltz te ha pedido que le traigas una bebida?",
+        "Seguramente que acradecerá una bebida alcohólica.",
+        "Me pregunto si Bartolo sabría algo..."
+      ]
+    }
+  ]
+}

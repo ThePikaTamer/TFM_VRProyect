@@ -23,6 +23,12 @@ public class ActivarTexto : MonoBehaviour
         if(other.tag=="Player")
         {
             CanvasDialogo.SetActive(true);
+            
+            if(this.GetComponent<DialogueNPC>()!=null)
+                GetComponent<DialogueNPC>().IniciarDialogoNormal();
+
+            else if(this.GetComponent<GauekoDialogController>() != null)
+                GetComponent<GauekoDialogController>().AlAcercarseJugador();
         }
     }
 

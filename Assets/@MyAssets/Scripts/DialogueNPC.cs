@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 
 // --- CLASES PARA LEER EL JSON ---
 [System.Serializable]
@@ -34,6 +35,9 @@ public class DialogueNPC : MonoBehaviour
 
     [Header("Archivo de Datos")]
     public TextAsset archivoJSON; // Arrastra aquí tu archivo .json
+
+    [Header("Eventos Especiales")]
+    public UnityEvent alTerminarPrimerDialogo;
 
     private DatosDialogo datos;
     private string[] lineasActuales;
@@ -114,6 +118,8 @@ public class DialogueNPC : MonoBehaviour
         else
         {
             // Se acabaron las líneas, cerramos el diálogo
+            if (ProgressionManager.Instance.estadoActual == 4)
+                alTerminarPrimerDialogo.Invoke();
             CerrarDialogo();
         }
     }

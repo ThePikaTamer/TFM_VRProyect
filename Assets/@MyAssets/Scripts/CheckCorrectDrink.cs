@@ -10,6 +10,9 @@ public class CheckCorrectDrink : MonoBehaviour
     public GameObject bottlePrefab;
     public Transform spawnPoint;
 
+    public GameObject aker;
+    public ProgressionManager progression;
+
     [Header("Configuración")]
     public float throwForce = 5f;
     public float upwardModifier = 1.5f;
@@ -68,6 +71,7 @@ public class CheckCorrectDrink : MonoBehaviour
     void ReturnSameBottle(GameObject bottle)
     {
         Debug.Log("La botella no está llena, te la devuelvo.");
+        aker.GetComponent<DialogueNPC>().IniciarDialogoEspecial("incompleto");
 
         // 1. Desactivar el socket para que no la atrape al soltarla
         socket.socketActive = false;
@@ -82,6 +86,7 @@ public class CheckCorrectDrink : MonoBehaviour
     void ReplaceWithNewBottle(GameObject oldBottle)
     {
         Debug.Log("Esta no es la bebida que necesito, vuelve a intentarlo");
+        aker.GetComponent<DialogueNPC>().IniciarDialogoEspecial("incorrecto");
 
         socket.socketActive = false;
         Destroy(oldBottle);
@@ -94,6 +99,8 @@ public class CheckCorrectDrink : MonoBehaviour
     void GiveReward(GameObject bottle)
     {
         Debug.Log("Ederki, auxe bai edari ona da.");
+        aker.GetComponent<DialogueNPC>().IniciarDialogoEspecial("correcto");
+        progression.estadoActual = 6;
 
         socket.socketActive = false;
         Destroy(bottle);
