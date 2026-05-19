@@ -48327,7 +48327,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 8e6b0a704e1d55143a7ab56c6bdadc87, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -60505,7 +60505,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: ab0fdda6d7a5ba4488355a8e2f9d7268, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -107989,7 +107989,7 @@ MonoBehaviour:
   comidaActual: {fileID: 0}
   velocidadHaciaComida: 1
   velocidadRetorno: 0.5
-  radioDeteccion: 7
+  radioDeteccion: 5
   distanciaParaComer: 1.2
 --- !u!54 &1806118233
 Rigidbody:
@@ -127856,9 +127856,9 @@ MonoBehaviour:
   m_fontSize: 0.25
   m_fontSizeBase: 0.25
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.1
+  m_fontSizeMax: 0.25
   m_fontStyle: 3
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
