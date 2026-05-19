@@ -41,13 +41,6 @@ public class ActivateSocketMachine : MonoBehaviour
             {
                 objetoCollider.enabled = false;
             }
-
-            // Opcional pero MUY recomendado: Desactivar el componente de agarre 
-            // (XRGrabInteractable) para que la mano del jugador no intente interactuar con él.
-            if (objetoInteractuable.transform.TryGetComponent<XRGrabInteractable>(out XRGrabInteractable grab))
-            {
-                grab.enabled = false;
-            }
         }
     }
 }

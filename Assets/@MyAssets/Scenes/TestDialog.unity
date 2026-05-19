@@ -2358,7 +2358,6 @@ Transform:
   - {fileID: 2034496330}
   - {fileID: 169720783}
   - {fileID: 726858036}
-  - {fileID: 1639701256}
   m_Father: {fileID: 2319095}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &63752872
@@ -4543,6 +4542,7 @@ Transform:
   - {fileID: 488976592}
   - {fileID: 1264187905}
   - {fileID: 1660417146}
+  - {fileID: 1639701256}
   m_Father: {fileID: 2319095}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &96431169
@@ -95386,7 +95386,7 @@ Transform:
   m_Children:
   - {fileID: 191585442}
   - {fileID: 1774839267}
-  m_Father: {fileID: 63049845}
+  m_Father: {fileID: 93012120}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1639701257
 MonoBehaviour:
