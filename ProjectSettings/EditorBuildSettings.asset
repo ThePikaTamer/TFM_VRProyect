@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/@MyAssets/Scenes/TestScene.unity
-    guid: 615a605389c96be47be9b98642f83e69
+    path: Assets/@MyAssets/Scenes/TestDialog.unity
+    guid: 6de3b371d6e100947a299b44184d3cc5
   m_configObjects:
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: e90371c5b8f98cd4c84cdb3134363d10, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: c407d2e4fe3f0e84d8d1a41aeb28f864, type: 2}

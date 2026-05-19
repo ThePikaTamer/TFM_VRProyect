@@ -141,8 +141,10 @@ PlayerSettings:
   loadStoreDebugModeEnabled: 0
   visionOSBundleVersion: 1.0
   tvOSBundleVersion: 1.0
-  bundleVersion: 0.1
-  preloadedAssets: []
+  bundleVersion: 0.1.5
+  preloadedAssets:
+  - {fileID: 790396815851046861, guid: e90371c5b8f98cd4c84cdb3134363d10, type: 2}
+  - {fileID: -2278830161731294609, guid: c407d2e4fe3f0e84d8d1a41aeb28f864, type: 2}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   m_HolographicPauseOnTrackingLoss: 1
@@ -854,7 +856,7 @@ PlayerSettings:
   hmiLogStartupTiming: 0
   hmiCpuConfiguration: 
   apiCompatibilityLevel: 6
-  activeInputHandler: 2
+  activeInputHandler: 1
   windowsGamepadBackendHint: 0
   cloudProjectId: ece1d9ec-6b20-48b6-acea-30d6cf263b0a
   framebufferDepthMemorylessMode: 0
