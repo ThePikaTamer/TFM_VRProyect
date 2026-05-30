@@ -31,7 +31,9 @@ public class DialogueNPC : MonoBehaviour
 {
     [Header("Configuración de UI")]
     public GameObject canvasDialogo;
-    public TextMeshProUGUI componenteTexto;
+    //public TextMeshProUGUI componenteTexto;
+    [Header("Efecto de Texto")]
+    public TypewritingEffect efectoEscribir;
 
     [Header("Archivo de Datos")]
     public TextAsset archivoJSON; // Arrastra aquí tu archivo .json
@@ -126,7 +128,8 @@ public class DialogueNPC : MonoBehaviour
 
     private void MostrarLineaActual()
     {
-        componenteTexto.text = lineasActuales[indiceLinea];
+        //componenteTexto.text = lineasActuales[indiceLinea];
+        efectoEscribir.EscribirTexto(lineasActuales[indiceLinea]);
     }
 
     public void CerrarDialogo()

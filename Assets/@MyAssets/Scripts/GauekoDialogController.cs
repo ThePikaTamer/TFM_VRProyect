@@ -17,8 +17,10 @@ public class GauekoDialogController : MonoBehaviour
     public GameObject panelPregunta;  // Arrastra el objeto con los botones Sí/No
     public GameObject panelDialogo;   // Arrastra el objeto con el botón Siguiente
 
-    [Header("Componentes de Texto")]
-    public TextMeshProUGUI componenteTextoDialogo; // El texto del panel de diálogo
+    //[Header("Componentes de Texto")]
+    //public TextMeshProUGUI componenteTextoDialogo; // El texto del panel de diálogo
+    [Header("Efecto de Texto")]
+    public TypewritingEffect efectoEscribir;
 
     [Header("Archivo JSON")]
     public TextAsset archivoJSON; // Arrastra aquí tu DialogoGaueko.json
@@ -140,7 +142,8 @@ public class GauekoDialogController : MonoBehaviour
 
     private void MostrarLineaActual()
     {
-        componenteTextoDialogo.text = lineasActuales[indiceLinea];
+        //componenteTextoDialogo.text = lineasActuales[indiceLinea];
+        efectoEscribir.EscribirTexto(lineasActuales[indiceLinea]);
     }
 
     public void ApagarTodo()

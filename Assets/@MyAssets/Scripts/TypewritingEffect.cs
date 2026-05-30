@@ -5,37 +5,33 @@ using UnityEngine;
 
 public class TypewritingEffect : MonoBehaviour
 {
-    [SerializeField] private string textToShow; //cambiar a que coja lo del json? o lo del otro script
     [SerializeField] private TextMeshProUGUI textUI;
-    [SerializeField] private float time;
+    [SerializeField] private float timePerChar = 0.05f;
 
-    // Start is called before the first frame update
-    void Start()
+    private Coroutine corrutinaActual;
+
+    // Esta es la función pública que llamarán los otros scripts
+    public void EscribirTexto(string nuevoTexto)
     {
-        StartCoroutine(nameof(ShowTextAddingChar));
-    }
-
-    IEnumerator showText()
-    {
-        textUI.text=textToShow;
-        textUI.maxVisibleCharacters=0;
-
-        foreach(char c in textToShow)
+        // Si ya había un texto escribiéndose, lo paramos para no superponerlos
+        if (corrutinaActual != null)
         {
-            textUI.maxVisibleCharacters++;
-            yield return new WaitForSeconds(time);
+            StopCoroutine(corrutinaActual);
         }
+
+        corrutinaActual = StartCoroutine(RutinaEscribir(nuevoTexto));
     }
 
-
-    IEnumerator ShowTextAddingChar()
+    private IEnumerator RutinaEscribir(string texto)
     {
-        textUI.text = "";
+        textUI.text = texto;
+        textUI.maxVisibleCharacters = 0;
 
-        foreach(char c in textToShow)
+        // Vamos revelando los caracteres uno a uno
+        for (int i = 0; i <= texto.Length; i++)
         {
-            textUI.text += c;
-            yield return new WaitForSeconds(time);
+            textUI.maxVisibleCharacters = i;
+            yield return new WaitForSeconds(timePerChar);
         }
     }
 }
