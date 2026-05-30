@@ -44,6 +44,12 @@
         "Seguramente que acradecerá una bebida alcohólica.",
         "Me pregunto si Bartolo sabría algo..."
       ]
+    },
+    {
+      "condicion": 6,
+      "lineas": [
+        "Pon la pieza del Lauburu en su sitio."
+      ]
     }
   ]
 }
