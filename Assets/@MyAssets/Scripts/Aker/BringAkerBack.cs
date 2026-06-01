@@ -49,6 +49,7 @@ public class BringAkerBack : MonoBehaviour
             //eliminar script tras completar?
 
             this.enabled = false;
+            //Destroy(gameObject);
         }
     }
 
