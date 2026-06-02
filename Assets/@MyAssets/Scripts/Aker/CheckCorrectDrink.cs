@@ -104,7 +104,7 @@ public class CheckCorrectDrink : MonoBehaviour
 
         socket.socketActive = false;
         Destroy(bottle);
-        Instantiate(successPrefab, spawnPoint.position, spawnPoint.rotation);
+        //Instantiate(successPrefab, spawnPoint.position, spawnPoint.rotation); //Se cambiaría esto
     }
 
     void LaunchObject(GameObject obj)
@@ -118,6 +118,14 @@ public class CheckCorrectDrink : MonoBehaviour
 
             Vector3 forceDirection = (spawnPoint.forward * throwForce) + (Vector3.up * upwardModifier);
             rb.AddForce(forceDirection, ForceMode.Impulse);
+        }
+    }
+
+    public void SpawnearPremio()
+    {
+        if (successPrefab != null && spawnPoint != null)
+        {
+            Instantiate(successPrefab, spawnPoint.position, spawnPoint.rotation);
         }
     }
 }

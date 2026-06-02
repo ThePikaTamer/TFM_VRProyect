@@ -40,11 +40,13 @@ public class DialogueNPC : MonoBehaviour
 
     [Header("Eventos Especiales")]
     public UnityEvent alTerminarPrimerDialogo;
+    public UnityEvent alTerminarDialogoCorrecto; //para el "último" diálogo
 
     private DatosDialogo datos;
     private string[] lineasActuales;
     private int indiceLinea;
     private bool enConversacion = false;
+    private bool esDialogoCorrectoActivo = false; //
 
     void Start()
     {
@@ -85,6 +87,11 @@ public class DialogueNPC : MonoBehaviour
     // --- FUNCIÓN PARA EVENTOS ESPECIALES (Llamar desde tu script de entregar objetos) ---
     public void IniciarDialogoEspecial(string claveEvento)
     {
+        if (claveEvento == "correcto")
+        {
+            esDialogoCorrectoActivo = true;
+        }
+
         // Buscar el diálogo que coincida con la clave (incompleto, incorrecto, correcto)
         foreach (DialogoEspecial dialogo in datos.dialogosEspeciales)
         {
@@ -122,6 +129,13 @@ public class DialogueNPC : MonoBehaviour
             // Se acabaron las líneas, cerramos el diálogo
             if (ProgressionManager.Instance.estadoActual == 4)
                 alTerminarPrimerDialogo.Invoke();
+
+            if (esDialogoCorrectoActivo)
+            {
+                alTerminarDialogoCorrecto.Invoke();
+                esDialogoCorrectoActivo = false; // Lo reseteamos para el futuro
+            }
+
             CerrarDialogo();
         }
     }

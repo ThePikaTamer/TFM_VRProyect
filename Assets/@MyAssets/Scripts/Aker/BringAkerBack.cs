@@ -36,21 +36,26 @@ public class BringAkerBack : MonoBehaviour
 
         if(other.tag=="Character")
         {
-            aker.GetComponent<AkerNavMeshMovement>().enabled = false;
-            aker.transform.position = posicionAker.position; //cambiar a que se mueva hacia la dirección
-            progression.estadoActual = 4;
-
-            rebañoNocheBien.SetActive(true);
-            rebañoNocheMal.SetActive(false);
-
-            pinturaAker.SetActive(false);
-            pinturaAkerBeltz.SetActive(true);
-
-            //eliminar script tras completar?
-
-            this.enabled = false;
-            //Destroy(gameObject);
+            StartCoroutine(cambiarPorAkerBeltz());
         }
     }
 
+
+    IEnumerator cambiarPorAkerBeltz()
+    {
+        aker.GetComponent<AkerNavMeshMovement>().enabled = false;
+        aker.transform.position = posicionAker.position; //cambiar a que se mueva hacia la dirección
+        progression.estadoActual = 4;
+
+        rebañoNocheBien.SetActive(true);
+        rebañoNocheMal.SetActive(false);
+
+        pinturaAker.SetActive(false);
+        pinturaAkerBeltz.SetActive(true);
+
+        //eliminar script tras completar?
+        yield return new WaitForSeconds(1f);
+        this.enabled = false;
+        Destroy(gameObject);
+    }
 }

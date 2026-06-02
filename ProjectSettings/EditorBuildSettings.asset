@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/@MyAssets/Scenes/water.unity
-    guid: 8066a901e6244e24fb139ffa9974ec7b
+    path: Assets/@MyAssets/Scenes/TestLightScene.unity
+    guid: f07370487b394414e8b87f002c746573
   m_configObjects:
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: e90371c5b8f98cd4c84cdb3134363d10, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: c407d2e4fe3f0e84d8d1a41aeb28f864, type: 2}

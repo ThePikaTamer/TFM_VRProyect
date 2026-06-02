@@ -18,6 +18,7 @@ public class DayStateChanger : MonoBehaviour
 
     [Header("Configuración de Iluminación")]
     [SerializeField] Light luzEntorno;
+    [SerializeField] Light luzEntornoRefuerzo;
     [SerializeField] Material skyboxDia;
     [SerializeField] Material skyboxNoche;
 
@@ -33,12 +34,48 @@ public class DayStateChanger : MonoBehaviour
     //public AudioSource audioManager;
     //[SerializeField] AudioClip switchWorldClip;
 
+    //Para las luces baked
+    public Texture2D[] darkLightmapDir, darkLightmapColor;
+    public Texture2D[] brightLightmapDir, brightLightmapColor;
+
+    private LightmapData[] darkLightmap, brightLightmap;
+
     // Start is called before the first frame update
     void Start()
     {
         //isNight = false;
         //audioManager = GameObject.FindGameObjectWithTag("SoundM").GetComponent<AudioSource>();
         ActualizarMundo();
+
+        List<LightmapData> dlightmap=new List<LightmapData>();
+
+        for (int i = 0; i <darkLightmapDir.Length; i++)
+        {
+            LightmapData lmdata=new LightmapData();
+
+            lmdata.lightmapDir= darkLightmapDir[i];
+            lmdata.lightmapColor = darkLightmapColor[i];
+
+            dlightmap.Add(lmdata);
+        }
+
+        darkLightmap=dlightmap.ToArray();
+
+
+        List<LightmapData> blightmap = new List<LightmapData>();
+
+        for (int i = 0; i < brightLightmapDir.Length; i++)
+        {
+            LightmapData lmdata = new LightmapData();
+
+            lmdata.lightmapDir = brightLightmapDir[i];
+            lmdata.lightmapColor = brightLightmapColor[i];
+
+            blightmap.Add(lmdata);
+        }
+
+        brightLightmap = blightmap.ToArray();
+
     }
 
 
@@ -99,19 +136,22 @@ public class DayStateChanger : MonoBehaviour
         dayWorld.SetActive(!isNight);
 
         // 2. Cambiar color de la luz
-        if (luzEntorno != null)
+        if (luzEntorno != null && luzEntornoRefuerzo!=null)
         {
             luzEntorno.color = isNight ? colorNoche : colorDia;
+            luzEntornoRefuerzo.color = isNight ? colorNoche : colorDia;
         }
 
         // 3. Cambiar el Skybox
         if (isNight && skyboxNoche != null)
         {
             RenderSettings.skybox = skyboxNoche;
+            LightmapSettings.lightmaps=darkLightmap;
         }
         else if (!isNight && skyboxDia != null)
         {
             RenderSettings.skybox = skyboxDia;
+            LightmapSettings.lightmaps = brightLightmap;
         }
 
         // 4. Forzar a Unity a actualizar la iluminación ambiental (opcional pero recomendado)
