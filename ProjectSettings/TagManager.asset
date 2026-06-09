@@ -12,6 +12,7 @@ TagManager:
   - Water
   - Wine
   - Correct
+  - HandTeleport
   layers:
   - Default
   - TransparentFX
@@ -25,9 +26,9 @@ TagManager:
   - Climbable
   - Inventory
   - Interactable
-  - Suimono_Water
-  - Suimono_Depth
-  - Suimono_Screen
+  - 
+  - 
+  - 
   - 
   - 
   - 
