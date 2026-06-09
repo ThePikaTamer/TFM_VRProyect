@@ -3,7 +3,10 @@
     {
       "condicion": 4,
       "lineas": [
-        "Necesito llevar algo para beber para el Akelarre pero como podrás ver,",
+        "Ah, un vástago (hij@) de la noche y del día, qué curioso...",
+        "Quizás puedas ayudarme con un asunto;",
+        "verás",
+        "necesito llevar algo para beber para el Akelarre pero como podrás ver,",
         "no puedo moverme de aquí,",
         "las ovejas necesitan que las proteja de los peligros de la noche.",
         "Toma esta botella, rellénala.",
@@ -27,13 +30,13 @@
     {
       "clave": "incompleto",
       "lineas": [
-        "Rellena la botella hasta el final."
+        "Tienes que rellenar la botella hasta el final."
       ]
     },
     {
       "clave": "incorrecto",
       "lineas": [
-        "Esta no es la bebida que necesito",
+        "Esta no es la bebida que necesito, necesito que me traigas una diferente.",
         "Vuelve a intentarlo."
       ]
     },

@@ -41974,6 +41974,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 901331207}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &903863147 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2fcbc2f9b68672247a160e6463880a2e, type: 3}
+  m_PrefabInstance: {fileID: 979683035}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &906486223
 GameObject:
   m_ObjectHideFlags: 0
@@ -45191,13 +45196,37 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2fcbc2f9b68672247a160e6463880a2e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 979683037}
   m_SourcePrefab: {fileID: 100100000, guid: 2fcbc2f9b68672247a160e6463880a2e, type: 3}
 --- !u!4 &979683036 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2fcbc2f9b68672247a160e6463880a2e, type: 3}
   m_PrefabInstance: {fileID: 979683035}
   m_PrefabAsset: {fileID: 0}
+--- !u!95 &979683037
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 903863147}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c1f97e555503844439da4bc06a071d8c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &984662268
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -82200,6 +82229,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  alTerminarDialogoCorrecto:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &1671097715
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -91436,9 +91468,14 @@ MonoBehaviour:
   lightSlider: {fileID: 0}
   player: {fileID: 0}
   luzEntorno: {fileID: 705507994}
+  luzEntornoRefuerzo: {fileID: 0}
   skyboxDia: {fileID: 0}
   skyboxNoche: {fileID: 0}
   isNight: 1
+  darkLightmapDir: []
+  darkLightmapColor: []
+  brightLightmapDir: []
+  brightLightmapColor: []
 --- !u!114 &1788757825
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96081,6 +96118,13 @@ MonoBehaviour:
   numItemsPlaced: 0
   planca: {fileID: 1342051127}
   machineAnimator: {fileID: 1887712127}
+  correctEvent:
+    Guid:
+      Data1: 502754643
+      Data2: 1190555755
+      Data3: 601156010
+      Data4: -638252197
+    Path: event:/CorrectItem
 --- !u!4 &1887712126
 Transform:
   m_ObjectHideFlags: 0
@@ -118183,6 +118227,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 456317305468711648, guid: c069f997ec8c6df48a38f5870770d2c9, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1946303036314609620, guid: c069f997ec8c6df48a38f5870770d2c9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -10.457
@@ -118221,6 +118269,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1946303036314609620, guid: c069f997ec8c6df48a38f5870770d2c9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4653763615479701649, guid: c069f997ec8c6df48a38f5870770d2c9, type: 3}
+      propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7002491341089579105, guid: c069f997ec8c6df48a38f5870770d2c9, type: 3}
@@ -119280,9 +119332,14 @@ MonoBehaviour:
   lightSlider: {fileID: 0}
   player: {fileID: 0}
   luzEntorno: {fileID: 705507994}
+  luzEntornoRefuerzo: {fileID: 0}
   skyboxDia: {fileID: 2100000, guid: c051fe5a20f72814f9643eb10ebbd2fc, type: 2}
   skyboxNoche: {fileID: 2100000, guid: d3823126980dd98479f7761e6d47338a, type: 2}
   isNight: 1
+  darkLightmapDir: []
+  darkLightmapColor: []
+  brightLightmapDir: []
+  brightLightmapColor: []
 --- !u!23 &5189617016277229237
 MeshRenderer:
   m_ObjectHideFlags: 0

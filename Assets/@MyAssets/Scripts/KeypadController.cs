@@ -1,9 +1,10 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
+using FMODUnity;
+using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
-using TMPro;
-using System;
 
 public class KeypadController : MonoBehaviour
 {
@@ -26,6 +27,11 @@ public class KeypadController : MonoBehaviour
     [SerializeField] private LeafRandomizer greenNumber;
     [SerializeField] private LeafRandomizer whiteNumber;
 
+    //Sonidos
+    [SerializeField] private EventReference correctEvent;
+    [SerializeField] private EventReference errorEvent;
+    [SerializeField] private EventReference keyPressEvent;
+
     void Start()
     {
         correctPassword.Clear();
@@ -42,6 +48,8 @@ public class KeypadController : MonoBehaviour
             return;
 
         inputPasswordList.Add(selectedNum);
+        //sonido tecla
+        RuntimeManager.PlayOneShot(keyPressEvent, transform.position);
 
         UpdateDisplay();
 
@@ -72,6 +80,8 @@ public class KeypadController : MonoBehaviour
         }
         else if(!allowMultipleActivations && !hasUsedCorrectCode)
         {
+            //sonido correcto
+            RuntimeManager.PlayOneShot(correctEvent, transform.position);
             onCorrectPAssword.Invoke();
             hasUsedCorrectCode = true;
             codeDisplay.text = successText;
@@ -81,6 +91,8 @@ public class KeypadController : MonoBehaviour
 
     private void IncorrectPassword()
     {
+        //sonido incorrecto
+        RuntimeManager.PlayOneShot(errorEvent, transform.position);
         onIncorrectPAssword.Invoke();
         StartCoroutine(ResetKeycode());
     }

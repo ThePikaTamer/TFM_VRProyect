@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using FMODUnity;
 
 public class DayNightMachineActivate : MonoBehaviour
 {
@@ -9,6 +10,11 @@ public class DayNightMachineActivate : MonoBehaviour
     public GameObject planca;
 
     public Animator machineAnimator;
+
+
+
+    [SerializeField] private EventReference correctEvent;
+    [SerializeField] private EventReference machineEvent;
 
     // Start is called before the first frame update
     void Start()
@@ -28,6 +34,8 @@ public class DayNightMachineActivate : MonoBehaviour
     public void AddAnoterItem()
     {
         numItemsPlaced++;
+        //sonido correct
+        RuntimeManager.PlayOneShot(correctEvent, transform.position);
     }
 
 
@@ -35,6 +43,7 @@ public class DayNightMachineActivate : MonoBehaviour
     {
         planca.SetActive(true);
         machineAnimator.SetBool("IsCorrect", true);
+        //RuntimeManager.PlayOneShot(machineEvent, transform.position); //suena bug
 
         yield return new WaitForSeconds(1f);
         this.enabled = false;

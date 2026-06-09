@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using FMODUnity;
 using UnityEngine;
 
 public class ActivateMachine : MonoBehaviour
@@ -11,6 +12,8 @@ public class ActivateMachine : MonoBehaviour
     public Animator machineAnimator;
 
     public GameObject box;
+
+    [SerializeField] private EventReference doorEvent;
 
     private void OnTriggerEnter(Collider other)
     {
@@ -31,6 +34,7 @@ public class ActivateMachine : MonoBehaviour
 
         box.GetComponent<RespawnObjects>().enabled = true;
 
+        RuntimeManager.PlayOneShot(doorEvent, transform.position);
         yield return new WaitForSeconds(1f);
 
         Destroy(gameObject); //para evitar que se vuelva a activar

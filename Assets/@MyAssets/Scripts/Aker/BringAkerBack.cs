@@ -1,6 +1,5 @@
 using System.Collections;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class BringAkerBack : MonoBehaviour
@@ -14,38 +13,36 @@ public class BringAkerBack : MonoBehaviour
 
     public ProgressionManager progression;
 
-    // Start is called before the first frame update
     void Start()
     {
         posicionAker.position = this.gameObject.transform.position;
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
     private void OnTriggerEnter(Collider other)
     {
-        //animación para aker moverse al centro.
-        //añadir a akerbeltz a los objetos de noche
-        //desactivar el script tras X segundos?
-
-        //print(other.name);
-
-        if(other.tag=="Character")
+        if (other.CompareTag("Character")) // Es un poco más eficiente que == "Character"
         {
+            // Desactivamos el collider para que no se dispare múltiples veces mientras esperamos
+            GetComponent<Collider>().enabled = false;
             StartCoroutine(cambiarPorAkerBeltz());
         }
     }
 
-
     IEnumerator cambiarPorAkerBeltz()
     {
-        aker.GetComponent<AkerNavMeshMovement>().enabled = false;
-        aker.GetComponentInChildren<Animator>().enabled = false;
-        aker.transform.position = posicionAker.position; //cambiar a que se mueva hacia la dirección
+        AkerNavMeshMovement akerMovement = aker.GetComponent<AkerNavMeshMovement>();
+
+        // 1. Le ordenamos a Aker que vaya a la posición usando NavMesh
+        akerMovement.IrAPosicionFinalYRetirarse(posicionAker.position);
+
+        // 2. Esperamos a que el script se desactive (sabemos que IrAPosicionFinalYRetirarse 
+        // desactiva el script "AkerNavMeshMovement" cuando llega a su destino).
+        while (akerMovement.enabled)
+        {
+            yield return null; // Espera al siguiente frame
+        }
+
+        // 3. Aker ha llegado a su posición final y está en Idle. Hacemos el cambio de progresión.
         progression.estadoActual = 4;
 
         rebañoNocheBien.SetActive(true);
@@ -54,7 +51,7 @@ public class BringAkerBack : MonoBehaviour
         pinturaAker.SetActive(false);
         pinturaAkerBeltz.SetActive(true);
 
-        //eliminar script tras completar?
+        // 4. Limpieza
         yield return new WaitForSeconds(1f);
         this.enabled = false;
         Destroy(gameObject);

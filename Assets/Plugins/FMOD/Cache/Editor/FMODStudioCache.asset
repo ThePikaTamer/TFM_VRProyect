@@ -1,0 +1,480 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8989536003985750927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Teclado/TecladoError
+  m_EditorClassIdentifier: 
+  Path: event:/Teclado/TecladoError
+  Guid:
+    Data1: 917405368
+    Data2: 1297325827
+    Data3: 1101127322
+    Data4: -835043473
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 309
+--- !u!114 &-8505141885991878181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/@MyAssets/FMOD/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639166240150189926
+  FileSizes:
+  - Name: 
+    Value: 1350
+  Exists: 1
+--- !u!114 &-8013701373699954675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/PuertaMaquina
+  m_EditorClassIdentifier: 
+  Path: event:/PuertaMaquina
+  Guid:
+    Data1: 262891896
+    Data2: 1126640716
+    Data3: -781436772
+    Data4: -827719046
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 989
+--- !u!114 &-7626146773679802855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SonidosObjetos/StaticaLamia
+  m_EditorClassIdentifier: 
+  Path: event:/SonidosObjetos/StaticaLamia
+  Guid:
+    Data1: -568173306
+    Data2: 1285062061
+    Data3: 94082217
+    Data4: -1707750746
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 12570
+--- !u!114 &-7569065897351068234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/@MyAssets/FMOD/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639166240150174691
+  FileSizes: []
+  Exists: 1
+--- !u!114 &-6252596847442378312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/CabraComer
+  m_EditorClassIdentifier: 
+  Path: event:/CabraComer
+  Guid:
+    Data1: -2082049510
+    Data2: 1306077902
+    Data3: 685233591
+    Data4: 463517571
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 576
+--- !u!114 &-6058990088143836764
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/PuertaAbrir
+  m_EditorClassIdentifier: 
+  Path: event:/PuertaAbrir
+  Guid:
+    Data1: 2124620202
+    Data2: 1085825217
+    Data3: 606500253
+    Data4: -53567499
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 800
+--- !u!114 &-5597209813104379400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SonidosObjetos/AguaFuente
+  m_EditorClassIdentifier: 
+  Path: event:/SonidosObjetos/AguaFuente
+  Guid:
+    Data1: 1247936037
+    Data2: 1100777003
+    Data3: -861694818
+    Data4: -1796446128
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 44999
+--- !u!114 &-2597893572756548406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/CorrectItem
+  m_EditorClassIdentifier: 
+  Path: event:/CorrectItem
+  Guid:
+    Data1: 502754643
+    Data2: 1190555755
+    Data3: 601156010
+    Data4: -638252197
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1413
+--- !u!114 &-2493167011597792626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Teclado/TecladoTecla
+  m_EditorClassIdentifier: 
+  Path: event:/Teclado/TecladoTecla
+  Guid:
+    Data1: -1737030891
+    Data2: 1285152255
+    Data3: -1689451375
+    Data4: 1383277950
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 125
+--- !u!114 &-2192521741517051451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Teclado/TecladoCorrect
+  m_EditorClassIdentifier: 
+  Path: event:/Teclado/TecladoCorrect
+  Guid:
+    Data1: 1046757948
+    Data2: 1205356863
+    Data3: -2105789277
+    Data4: -464035984
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1184
+--- !u!114 &-1234818560449391245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SonidosObjetos/Fireplace
+  m_EditorClassIdentifier: 
+  Path: event:/SonidosObjetos/Fireplace
+  Guid:
+    Data1: 1928330874
+    Data2: 1285746350
+    Data3: 520406448
+    Data4: 1314308618
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 28648
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: -8505141885991878181}
+  - {fileID: -7569065897351068234}
+  EditorEvents:
+  - {fileID: -5597209813104379400}
+  - {fileID: 717647514551894033}
+  - {fileID: 2025037506062869908}
+  - {fileID: -7626146773679802855}
+  - {fileID: -2493167011597792626}
+  - {fileID: -6252596847442378312}
+  - {fileID: -2192521741517051451}
+  - {fileID: -2597893572756548406}
+  - {fileID: -6058990088143836764}
+  - {fileID: -8989536003985750927}
+  - {fileID: -8013701373699954675}
+  - {fileID: -1234818560449391245}
+  EditorParameters:
+  - {fileID: 6096586549738245107}
+  MasterBanks:
+  - {fileID: -7569065897351068234}
+  StringsBanks:
+  - {fileID: -8505141885991878181}
+  cacheVersion: 131858
+  cacheTime: 639166240150189926
+  SerializableEventsDict:
+  - key: event:/SonidosObjetos/AguaFuente
+    index: 0
+  - key: event:/SonidosObjetos/Ovejas
+    index: 1
+  - key: event:/Ambiente/Ambientes
+    index: 2
+  - key: event:/SonidosObjetos/StaticaLamia
+    index: 3
+  - key: event:/Teclado/TecladoTecla
+    index: 4
+  - key: event:/CabraComer
+    index: 5
+  - key: event:/Teclado/TecladoCorrect
+    index: 6
+  - key: event:/CorrectItem
+    index: 7
+  - key: event:/PuertaAbrir
+    index: 8
+  - key: event:/Teclado/TecladoError
+    index: 9
+  - key: event:/PuertaMaquina
+    index: 10
+  - key: event:/SonidosObjetos/Fireplace
+    index: 11
+--- !u!114 &349665356373798357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Ambientes/Lugar
+  m_EditorClassIdentifier: 
+  Name: Lugar
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 2667437982
+    data2: 2933474959
+  Type: 2
+  IsGlobal: 1
+  Labels:
+  - Cueva
+  - Monte
+  - Rio
+  Exists: 1
+--- !u!114 &717647514551894033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SonidosObjetos/Ovejas
+  m_EditorClassIdentifier: 
+  Path: event:/SonidosObjetos/Ovejas
+  Guid:
+    Data1: -1970059443
+    Data2: 1342123320
+    Data3: 892005293
+    Data4: -1385416660
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 14000
+--- !u!114 &2025037506062869908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambiente/Ambientes
+  m_EditorClassIdentifier: 
+  Path: event:/Ambiente/Ambientes
+  Guid:
+    Data1: -23409506
+    Data2: 1092886498
+    Data3: -388854610
+    Data4: 1042420954
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 349665356373798357}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &6096586549738245107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Lugar
+  m_EditorClassIdentifier: 
+  Name: Lugar
+  StudioPath: parameter:/Lugar
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 2667437982
+    data2: 2933474959
+  Type: 2
+  IsGlobal: 1
+  Labels:
+  - Cueva
+  - Monte
+  - Rio
+  Exists: 1
