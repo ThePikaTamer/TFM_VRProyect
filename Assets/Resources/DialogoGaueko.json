@@ -3,7 +3,7 @@
     {
       "condicion": 0,
       "lineas": [
-        "Qué sorpresa. No esperaba encontrarme con un vástago (hij@) de la noche y del día atrapado aquí conmigo.",
+        "Qué sorpresa. No esperaba encontrarme con un vástago de la noche y del día atrapado aquí conmigo.",
         "...",
         "Parece que no sabes en la situación en la que te encuentras.",
         "Estás dentro de la cueva de Amboto, no podrás salir de aquí a no ser de que tengas la llave.",
@@ -58,6 +58,13 @@
       "condicion": 6,
       "lineas": [
         "Pon la pieza del Lauburu en su sitio."
+      ]
+    },
+    {
+      "condicion": 7,
+      "lineas": [
+        "Hasta aquí llega la demo.",
+        "En la próxima se añadirá a la lamia y el basajaun."
       ]
     }
   ]
