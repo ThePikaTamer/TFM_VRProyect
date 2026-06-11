@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using FMODUnity;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -8,9 +9,9 @@ public class DayStateChanger : MonoBehaviour
     //Mundos
     [SerializeField] GameObject dayWorld;
     [SerializeField] GameObject nightWorld;
-    //pueden no usarse
-    [SerializeField] GameObject dayCharas;
-    [SerializeField] GameObject nightCharas;
+    //PArtículas
+    [SerializeField] GameObject dayParticles;
+    [SerializeField] GameObject nightParticles;
     
     //
     [SerializeField] GameObject lightSlider; //UI
@@ -39,6 +40,9 @@ public class DayStateChanger : MonoBehaviour
     public Texture2D[] brightLightmapDir, brightLightmapColor;
 
     private LightmapData[] darkLightmap, brightLightmap;
+
+    //sonido
+    [SerializeField] private EventReference palancaEvent;
 
     // Start is called before the first frame update
     void Start()
@@ -83,12 +87,16 @@ public class DayStateChanger : MonoBehaviour
     {
         if (other.CompareTag("DayZone") && isNight)
         {
+            dayParticles.SetActive(true);
+            dayParticles.GetComponent<ParticleSystem>().Play();
             isNight = false;
             ActualizarMundo();
         }
 
         if (other.CompareTag("NightZone") && !isNight)
         {
+            nightParticles.SetActive(true);
+            nightParticles.GetComponent<ParticleSystem>().Play();
             isNight = true;
             ActualizarMundo();
         }
@@ -153,6 +161,8 @@ public class DayStateChanger : MonoBehaviour
             RenderSettings.skybox = skyboxDia;
             LightmapSettings.lightmaps = brightLightmap;
         }
+
+        RuntimeManager.PlayOneShot(palancaEvent, transform.position);
 
         // 4. Forzar a Unity a actualizar la iluminación ambiental (opcional pero recomendado)
         DynamicGI.UpdateEnvironment();

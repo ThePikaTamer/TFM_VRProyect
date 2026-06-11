@@ -42,10 +42,10 @@ MonoBehaviour:
   Path: Assets/@MyAssets/FMOD/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639166350129275182
+  lastModified: 639167058084801218
   FileSizes:
   - Name: 
-    Value: 1350
+    Value: 1398
   Exists: 1
 --- !u!114 &-8013701373699954675
 MonoBehaviour:
@@ -116,7 +116,7 @@ MonoBehaviour:
   Path: Assets/@MyAssets/FMOD/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639166350129265193
+  lastModified: 639167058084786118
   FileSizes: []
   Exists: 1
 --- !u!114 &-6252596847442378312
@@ -200,6 +200,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 44999
+--- !u!114 &-3639605872396435960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Palanca
+  m_EditorClassIdentifier: 
+  Path: event:/Palanca
+  Guid:
+    Data1: 741747477
+    Data2: 1265928293
+    Data3: 2070550407
+    Data4: 491597121
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 602
 --- !u!114 &-2597893572756548406
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -336,6 +363,7 @@ MonoBehaviour:
   - {fileID: -8989536003985750927}
   - {fileID: -8013701373699954675}
   - {fileID: -1234818560449391245}
+  - {fileID: -3639605872396435960}
   EditorParameters:
   - {fileID: 6096586549738245107}
   MasterBanks:
@@ -343,7 +371,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -8505141885991878181}
   cacheVersion: 131858
-  cacheTime: 639166350129275182
+  cacheTime: 639167058084801218
   SerializableEventsDict:
   - key: event:/SonidosObjetos/AguaFuente
     index: 0
@@ -369,6 +397,8 @@ MonoBehaviour:
     index: 10
   - key: event:/SonidosObjetos/Fireplace
     index: 11
+  - key: event:/Palanca
+    index: 12
 --- !u!114 &349665356373798357
 MonoBehaviour:
   m_ObjectHideFlags: 0
