@@ -5,6 +5,7 @@ using UnityEngine;
 public class DEactivateTeleport : MonoBehaviour
 {
     [SerializeField] TeleportToggle teleportToggle;
+    [SerializeField] GameObject UIRay;
 
     // Start is called before the first frame update
     void Start()
@@ -23,6 +24,7 @@ public class DEactivateTeleport : MonoBehaviour
         if(other.tag== "HandTeleport")
         {
             teleportToggle.enabled = false;
+            UIRay.SetActive(false);
         }
     }
 

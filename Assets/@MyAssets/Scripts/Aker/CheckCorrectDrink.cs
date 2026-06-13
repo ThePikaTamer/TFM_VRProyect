@@ -8,7 +8,8 @@ public class CheckCorrectDrink : MonoBehaviour
     public XRSocketInteractor socket;
     public GameObject successPrefab;
     public GameObject bottlePrefab;
-    public Transform spawnPoint;
+    public Transform bottleSpawnPoint;
+    public Transform lauburuSpawnPoint;
 
     public GameObject aker;
     public ProgressionManager progression;
@@ -93,7 +94,7 @@ public class CheckCorrectDrink : MonoBehaviour
 
         // Simplemente aparece en el spawnPoint, la física hará que caiga al suelo suavemente
         // o se quede ahí para que el jugador la coja.
-        Instantiate(bottlePrefab, spawnPoint.position, spawnPoint.rotation);
+        Instantiate(bottlePrefab, bottleSpawnPoint.position, bottleSpawnPoint.rotation);
     }
 
     void GiveReward(GameObject bottle)
@@ -116,16 +117,16 @@ public class CheckCorrectDrink : MonoBehaviour
             rb.velocity = Vector3.zero;
             rb.angularVelocity = Vector3.zero;
 
-            Vector3 forceDirection = (spawnPoint.forward * throwForce) + (Vector3.up * upwardModifier);
+            Vector3 forceDirection = (bottleSpawnPoint.forward * throwForce) + (Vector3.up * upwardModifier);
             rb.AddForce(forceDirection, ForceMode.Impulse);
         }
     }
 
     public void SpawnearPremio()
     {
-        if (successPrefab != null && spawnPoint != null)
+        if (successPrefab != null && lauburuSpawnPoint != null)
         {
-            Instantiate(successPrefab, spawnPoint.position, spawnPoint.rotation);
+            Instantiate(successPrefab, lauburuSpawnPoint.position, lauburuSpawnPoint.rotation);
         }
     }
 }
