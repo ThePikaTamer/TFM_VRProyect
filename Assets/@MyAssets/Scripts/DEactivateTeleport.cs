@@ -1,11 +1,13 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.XR.Interaction.Toolkit;
 
 public class DEactivateTeleport : MonoBehaviour
 {
     [SerializeField] TeleportToggle teleportToggle;
-    [SerializeField] GameObject UIRay;
+    [SerializeField] GameObject teleport;
+    [SerializeField] XRRayInteractor interactor;
 
     // Start is called before the first frame update
     void Start()
@@ -24,7 +26,8 @@ public class DEactivateTeleport : MonoBehaviour
         if(other.tag== "HandTeleport")
         {
             teleportToggle.enabled = false;
-            UIRay.SetActive(false);
+            interactor.enabled = false;
+            teleport.SetActive(false);
         }
     }
 
@@ -33,6 +36,7 @@ public class DEactivateTeleport : MonoBehaviour
         if (other.tag == "HandTeleport")
         {
             teleportToggle.enabled = true;
+            teleport.SetActive(true);
         }
     }
 }
