@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using FMODUnity;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -16,6 +17,8 @@ public class SpawnObject : MonoBehaviour
 
     private bool isActivated = false; // Para evitar que se active varias veces antes de destruirse
 
+    //sonido
+    [SerializeField] private EventReference correctEvent;
 
     private void OnTriggerEnter(Collider other)
     {
@@ -49,6 +52,9 @@ public class SpawnObject : MonoBehaviour
             // Aplicamos la fuerza de tipo Impulso (ideal para lanzamientos instantáneos)
             rb.AddForce(forceDirection, ForceMode.Impulse);
         }
+
+
+        RuntimeManager.PlayOneShot(correctEvent, transform.position);
 
         yield return new WaitForSeconds(1f);
 
