@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -14,5 +15,11 @@ public class GameManager : MonoBehaviour
     void Update()
     {
         
+    }
+    //es un scene manager pero bueno...
+
+    public void loadMainScene()
+    {
+        SceneManager.LoadScene(1);
     }
 }
