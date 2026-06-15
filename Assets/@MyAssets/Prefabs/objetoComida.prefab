@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 8213389166124869519}
   - component: {fileID: 5930381125851027367}
   - component: {fileID: 780202771557408451}
+  - component: {fileID: 7789567256620296992}
   m_Layer: 0
   m_Name: objetoComida
   m_TagString: Comida
@@ -288,6 +289,19 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!114 &7789567256620296992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5469118007183549660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd6b36100fa3c88459c8649c765edf48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  destroyTime: 20
 --- !u!1 &5628601066435923346
 GameObject:
   m_ObjectHideFlags: 0

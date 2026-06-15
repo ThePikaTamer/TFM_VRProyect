@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
@@ -24,6 +25,10 @@ public class SpawnComidaBolsa : MonoBehaviour
     //para que aker se mueva
     [SerializeField] private AkerNavMeshMovement scriptMovimientoPersonaje;
 
+    //para mostraar la interfaz
+    private bool tutoMostrado = false;
+    [SerializeField] private GameObject tutorial;
+
     // Modifica el método para recibir el interactor que interactúa con la bolsa
     public void SetBolsaAgarrada(SelectEnterEventArgs args)
     {
@@ -31,8 +36,22 @@ public class SpawnComidaBolsa : MonoBehaviour
         // Si es un Socket, esto será null y 'bolsaEstaAgarrada' seguirá siendo false
         if (args.interactorObject is XRDirectInteractor)
         {
+            if(tutoMostrado==false)
+            {
+                StartCoroutine(primeraVezTuto());
+            }
+
             bolsaEstaAgarrada = true;
         }
+    }
+
+    IEnumerator primeraVezTuto()
+    {
+        tutorial.SetActive(true);
+        tutoMostrado=true;
+
+        yield return new WaitForSeconds(5f);
+        tutorial.SetActive(false);
     }
 
     public void SetBolsaSoltada(SelectExitEventArgs args)
