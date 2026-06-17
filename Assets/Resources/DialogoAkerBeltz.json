@@ -5,18 +5,26 @@
       "lineas": [
         "Ah, un vástago de la noche y del día, qué curioso...",
         "Quizás puedas ayudarme con un asunto;",
-        "verás,",
-        "necesito llevar algo para beber para el Akelarre pero como podrás ver,",
-        "no puedo moverme de aquí,",
+        "verás, necesito llevar algo para beber para el Akelarre,",
+        "pero como podrás ver no puedo moverme de aquí,",
         "las ovejas necesitan que las proteja de los peligros de la noche.",
         "Toma esta botella, rellénala.",
         "Te daré un objeto muy valioso si consigues traer una bebida adecuada a cambio."
+      ],
+      "audios": [
+        "event:/VO/Aker/Normal_Linea1",
+        "event:/VO/Aker/Normal_Linea2",
+        "event:/VO/Aker/Normal_Linea3",
+        "event:/VO/Aker/Normal_Linea4",
+        "event:/VO/Aker/Normal_Linea5",
+        "event:/VO/Aker/Normal_Linea6",
+        "event:/VO/Aker/Normal_Linea7"
       ]
     },
     {
       "condicion": 5,
       "lineas": [
-        "¿Has traido algo?."
+        "¿Has traido algo?"
       ]
     },
     {
@@ -31,6 +39,9 @@
       "clave": "incompleto",
       "lineas": [
         "Tienes que rellenar la botella hasta el final."
+      ],
+      "audios": [
+        "event:/VO/Aker/Especial_Rellenar"
       ]
     },
     {
@@ -38,6 +49,10 @@
       "lineas": [
         "Esta no es la bebida que necesito, necesito que me traigas una diferente.",
         "Vuelve a intentarlo."
+      ],
+      "audios": [
+        "event:/VO/Aker/Especial_Mal1",
+        "event:/VO/Aker/Especial_Mal2"
       ]
     },
     {
@@ -46,6 +61,11 @@
         "Gracias por la bebida, y encima es txakolí.",
         "Muchas gracias.",
         "Te daré el objeto prometido, hasta más ver."
+      ],
+      "audios": [
+        "event:/VO/Aker/Especial_Bien1",
+        "event:/VO/Aker/Especial_Bien2",
+        "event:/VO/Aker/Especial_Bien3"
       ]
     }
   ]

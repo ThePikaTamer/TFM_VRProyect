@@ -10,6 +10,7 @@ public class DialogoNormal
 {
     public int condicion;
     public string[] lineas;
+    public string[] audios;
 }
 
 [System.Serializable]
@@ -17,6 +18,7 @@ public class DialogoEspecial
 {
     public string clave;
     public string[] lineas;
+    public string[] audios;
 }
 
 [System.Serializable]
@@ -44,9 +46,13 @@ public class DialogueNPC : MonoBehaviour
 
     private DatosDialogo datos;
     private string[] lineasActuales;
+    private string[] audiosActuales;
     private int indiceLinea;
     private bool enConversacion = false;
     private bool esDialogoCorrectoActivo = false; //
+
+    // FMOD: Instancia para controlar la reproducción de la voz actual
+    private FMOD.Studio.EventInstance vozInstance; // <-- ¡NUEVO!
 
     void Start()
     {
@@ -76,7 +82,7 @@ public class DialogueNPC : MonoBehaviour
         {
             if (dialogo.condicion == progresoActual)
             {
-                EmpezarConversacion(dialogo.lineas);
+                EmpezarConversacion(dialogo.lineas, dialogo.audios);
                 return;
             }
         }
@@ -97,7 +103,7 @@ public class DialogueNPC : MonoBehaviour
         {
             if (dialogo.clave == claveEvento)
             {
-                EmpezarConversacion(dialogo.lineas);
+                EmpezarConversacion(dialogo.lineas, dialogo.audios);
                 return;
             }
         }
@@ -105,9 +111,10 @@ public class DialogueNPC : MonoBehaviour
     }
 
     // --- LÓGICA INTERNA DE LA CONVERSACIÓN ---
-    private void EmpezarConversacion(string[] lineas)
+    private void EmpezarConversacion(string[] lineas, string[] audios)
     {
         lineasActuales = lineas;
+        lineasActuales = audios;
         indiceLinea = 0;
         enConversacion = true;
         canvasDialogo.SetActive(true);
@@ -144,11 +151,45 @@ public class DialogueNPC : MonoBehaviour
     {
         //componenteTexto.text = lineasActuales[indiceLinea];
         efectoEscribir.EscribirTexto(lineasActuales[indiceLinea]);
+
+        // 2. REPRODUCIR AUDIO DE FMOD
+        ReproducirVozFMOD();
+    }
+
+    private void ReproducirVozFMOD()
+    {
+        // Si ya hay una voz sonando, la detenemos inmediatamente para que no se solape
+        vozInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
+        vozInstance.release();
+
+        // Verificamos que existan audios en este bloque y que el índice sea válido
+        if (audiosActuales != null && indiceLinea < audiosActuales.Length)
+        {
+            string pathEvento = audiosActuales[indiceLinea];
+
+            // Comprobamos que no esté vacío el string en el JSON
+            if (!string.IsNullOrEmpty(pathEvento))
+            {
+                // Creamos la instancia del evento de FMOD
+                vozInstance = FMODUnity.RuntimeManager.CreateInstance(pathEvento);
+
+                // ¡CRUCIAL PARA VR!: Sincroniza la posición del audio con la posición 3D de este NPC
+                vozInstance.set3DAttributes(FMODUnity.RuntimeUtils.To3DAttributes(gameObject));
+
+                // Arrancamos el audio
+                vozInstance.start();
+            }
+        }
     }
 
     public void CerrarDialogo()
     {
         enConversacion = false;
         canvasDialogo.SetActive(false);
+    }
+    private void OnDestroy()
+    {
+        // Limpieza de memoria obligatoria de FMOD al destruir el objeto
+        vozInstance.release();
     }
 }

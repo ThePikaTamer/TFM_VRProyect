@@ -42,10 +42,10 @@ MonoBehaviour:
   Path: Assets/@MyAssets/FMOD/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639169751797524193
+  lastModified: 639172995140112028
   FileSizes:
   - Name: 
-    Value: 1398
+    Value: 1918
   Exists: 1
 --- !u!114 &-8013701373699954675
 MonoBehaviour:
@@ -116,7 +116,7 @@ MonoBehaviour:
   Path: Assets/@MyAssets/FMOD/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639169751797513696
+  lastModified: 639172995140096892
   FileSizes: []
   Exists: 1
 --- !u!114 &-6252596847442378312
@@ -200,6 +200,60 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 44999
+--- !u!114 &-4883032908328938098
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Normal_Linea1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Normal_Linea1
+  Guid:
+    Data1: -1192384908
+    Data2: 1298728267
+    Data3: 1785179068
+    Data4: -2109724794
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 5800
+--- !u!114 &-4259740806852342371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Especial_Rellenar
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Especial_Rellenar
+  Guid:
+    Data1: 512945945
+    Data2: 1074601849
+    Data3: -841620588
+    Data4: -908162534
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-3639605872396435960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -308,6 +362,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1184
+--- !u!114 &-1235604509627825647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Especial_Bien3
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Especial_Bien3
+  Guid:
+    Data1: 1282866383
+    Data2: 1177265585
+    Data3: -1044334146
+    Data4: -920713891
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4100
 --- !u!114 &-1234818560449391245
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -335,6 +416,60 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 28648
+--- !u!114 &-1006749453178317956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Normal_Linea3
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Normal_Linea3
+  Guid:
+    Data1: 1336697291
+    Data2: 1325550106
+    Data3: -584130124
+    Data4: -611552125
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3900
+--- !u!114 &-678710864510176567
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Especial_Mal1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Especial_Mal1
+  Guid:
+    Data1: -707561224
+    Data2: 1075514705
+    Data3: 36522134
+    Data4: 841171020
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3900
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -364,6 +499,19 @@ MonoBehaviour:
   - {fileID: -8013701373699954675}
   - {fileID: -1234818560449391245}
   - {fileID: -3639605872396435960}
+  - {fileID: 6007284369393738857}
+  - {fileID: 5719629822455946720}
+  - {fileID: -4259740806852342371}
+  - {fileID: 6652411516999877618}
+  - {fileID: 236792262806504731}
+  - {fileID: 8888347355269134589}
+  - {fileID: -4883032908328938098}
+  - {fileID: 8955448723476683098}
+  - {fileID: 4558273829904699648}
+  - {fileID: -1006749453178317956}
+  - {fileID: -1235604509627825647}
+  - {fileID: 5261993825611717664}
+  - {fileID: -678710864510176567}
   EditorParameters:
   - {fileID: 6096586549738245107}
   MasterBanks:
@@ -371,7 +519,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -8505141885991878181}
   cacheVersion: 131858
-  cacheTime: 639169751797524193
+  cacheTime: 639172995140112028
   SerializableEventsDict:
   - key: event:/SonidosObjetos/AguaFuente
     index: 0
@@ -399,6 +547,59 @@ MonoBehaviour:
     index: 11
   - key: event:/Palanca
     index: 12
+  - key: event:/VO/Aker/Normal_Linea5
+    index: 13
+  - key: event:/VO/Aker/Normal_Linea6
+    index: 14
+  - key: event:/VO/Aker/Especial_Rellenar
+    index: 15
+  - key: event:/VO/Aker/Especial_Mal2
+    index: 16
+  - key: event:/VO/Aker/Normal_Linea7
+    index: 17
+  - key: event:/VO/Aker/Normal_Linea2
+    index: 18
+  - key: event:/VO/Aker/Normal_Linea1
+    index: 19
+  - key: event:/VO/Aker/Especial_Bien2
+    index: 20
+  - key: event:/VO/Aker/Normal_Linea4
+    index: 21
+  - key: event:/VO/Aker/Normal_Linea3
+    index: 22
+  - key: event:/VO/Aker/Especial_Bien3
+    index: 23
+  - key: event:/VO/Aker/Especial_Bien1
+    index: 24
+  - key: event:/VO/Aker/Especial_Mal1
+    index: 25
+--- !u!114 &236792262806504731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Normal_Linea7
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Normal_Linea7
+  Guid:
+    Data1: 905497435
+    Data2: 1282993999
+    Data3: -1936548693
+    Data4: -879489886
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 5800
 --- !u!114 &349665356373798357
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -481,6 +682,114 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &4558273829904699648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Normal_Linea4
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Normal_Linea4
+  Guid:
+    Data1: -403342654
+    Data2: 1317819670
+    Data3: -1688942151
+    Data4: 962758155
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2200
+--- !u!114 &5261993825611717664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Especial_Bien1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Especial_Bien1
+  Guid:
+    Data1: 873714144
+    Data2: 1184141200
+    Data3: 1105545360
+    Data4: 1436751778
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4400
+--- !u!114 &5719629822455946720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Normal_Linea6
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Normal_Linea6
+  Guid:
+    Data1: 1622211846
+    Data2: 1302233267
+    Data3: 728930193
+    Data4: 869394605
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2300
+--- !u!114 &6007284369393738857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Normal_Linea5
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Normal_Linea5
+  Guid:
+    Data1: 1559241987
+    Data2: 1333612674
+    Data3: 1512103326
+    Data4: 1681974314
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3500
 --- !u!114 &6096586549738245107
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -508,3 +817,84 @@ MonoBehaviour:
   - Monte
   - Rio
   Exists: 1
+--- !u!114 &6652411516999877618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Especial_Mal2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Especial_Mal2
+  Guid:
+    Data1: 1155392822
+    Data2: 1166091610
+    Data3: -1116816989
+    Data4: 1201395956
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &8888347355269134589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Normal_Linea2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Normal_Linea2
+  Guid:
+    Data1: 473083744
+    Data2: 1168959206
+    Data3: -58156643
+    Data4: 941744642
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2800
+--- !u!114 &8955448723476683098
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Aker/Especial_Bien2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Aker/Especial_Bien2
+  Guid:
+    Data1: 400307897
+    Data2: 1182608677
+    Data3: 1287937666
+    Data4: 728572532
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1350

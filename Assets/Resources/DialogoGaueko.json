@@ -15,6 +15,20 @@
         "Yo tengo la primera parte, ten, colócala en la plataforma del centro,",
         "se abrirán espacios en miniatura a los que podrás acceder.",
         "Si necesitas ayuda no dudes en hablar conmigo."
+      ],
+      "audios": [
+        "event:/VO/Gaueko/Normal_Linea1",
+        "event:/VO/Gaueko/Normal_Linea2",
+        "event:/VO/Gaueko/Normal_Linea3",
+        "event:/VO/Gaueko/Normal_Linea4",
+        "event:/VO/Gaueko/Normal_Linea5",
+        "event:/VO/Gaueko/Normal_Linea6",
+        "event:/VO/Gaueko/Normal_Linea7",
+        "event:/VO/Gaueko/Normal_Linea8",
+        "event:/VO/Gaueko/Normal_Linea9",
+        "event:/VO/Gaueko/Normal_Linea10",
+        "event:/VO/Gaueko/Normal_Linea11",
+        "event:/VO/Gaueko/Normal_Linea12"
       ]
     },
     {
@@ -23,6 +37,11 @@
         "Recuerda que puedes cambiar entre el día y la noche.",
         "Las cosas pueden cambiar de un estado a otro.",
         "Si no sabes por dónde avanzar cambia al otro estado."
+      ],
+      "audios": [
+        "event:/VO/Gaueko/Pista_1_Linea1",
+        "event:/VO/Gaueko/Pista_1_Linea2",
+        "event:/VO/Gaueko/Pista_1_Linea3"
       ]
     },
     {
@@ -30,6 +49,10 @@
       "lineas": [
         "He escuchado un rebaño de ovejas al otro lado de la puerta,",
         "se dice que los machos cabríos negros las pueden proteger."
+      ],
+      "audios": [
+        "event:/VO/Gaueko/Pista_2_Linea1",
+        "event:/VO/Gaueko/Pista_2_Linea2"
       ]
     },
     {
@@ -37,6 +60,10 @@
       "lineas": [
         "¿Has encontrado al macho cabrío?",
         "Tendrás que atraerlo de alguna forma al centro del rebaño."
+      ],
+      "audios": [
+        "event:/VO/Gaueko/Pista_3_Linea1",
+        "event:/VO/Gaueko/Pista_3_Linea2"
       ]
     },
     {
@@ -44,6 +71,10 @@
       "lineas": [
         "Recuerda cambiar entre el día y la noche.",
         "E interactuar con los cambios."
+      ],
+      "audios": [
+        "event:/VO/Gaueko/Pista_4_Linea1",
+        "event:/VO/Gaueko/Pista_4_Linea2"
       ]
     },
     {
@@ -52,12 +83,20 @@
         "¿Akerbeltz te ha pedido que le traigas una bebida?",
         "Seguramente que agradecerá una bebida alcohólica.",
         "Me pregunto si Bartolo sabría algo..."
+      ],
+      "audios": [
+        "event:/VO/Gaueko/Pista_5_Linea1",
+        "event:/VO/Gaueko/Pista_5_Linea2",
+        "event:/VO/Gaueko/Pista_5_Linea3"
       ]
     },
     {
       "condicion": 6,
       "lineas": [
         "Pon la pieza del Lauburu en su sitio."
+      ],
+      "audios": [
+        "event:/VO/Gaueko/Pista_6_Linea1"
       ]
     },
     {
@@ -65,6 +104,10 @@
       "lineas": [
         "Hasta aquí llega la demo.",
         "En la próxima se añadirá a la lamia y el basajaun."
+      ],
+      "audios": [
+        "event:/VO/Gaueko/Pista_7_Linea1",
+        "event:/VO/Gaueko/Pista_7_Linea2"
       ]
     }
   ]

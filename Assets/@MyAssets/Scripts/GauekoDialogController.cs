@@ -30,8 +30,12 @@ public class GauekoDialogController : MonoBehaviour
 
     private DatosDialogoGaueko datos;
     private string[] lineasActuales;
+    private string[] audiosActuales;
     private int indiceLinea;
     private bool enConversacion = false;
+
+    // FMOD: Instancia para controlar la reproducción de la voz de Gaueko
+    private FMOD.Studio.EventInstance vozInstance;
 
     void Start()
     {
@@ -104,6 +108,7 @@ public class GauekoDialogController : MonoBehaviour
             if (dialogo.condicion == progresoActual)
             {
                 lineasActuales = dialogo.lineas;
+                audiosActuales = dialogo.audios;
                 indiceLinea = 0;
                 enConversacion = true;
                 MostrarLineaActual();
@@ -144,12 +149,48 @@ public class GauekoDialogController : MonoBehaviour
     {
         //componenteTextoDialogo.text = lineasActuales[indiceLinea];
         efectoEscribir.EscribirTexto(lineasActuales[indiceLinea]);
+
+        ReproducirVozFMOD();
+    }
+    private void ReproducirVozFMOD()
+    {
+        // Detener inmediatamente la frase anterior para evitar solapamientos
+        vozInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
+        vozInstance.release();
+
+        // Validar que tengamos la lista de audios y el índice sea correcto
+        if (audiosActuales != null && indiceLinea < audiosActuales.Length)
+        {
+            string pathEvento = audiosActuales[indiceLinea];
+
+            if (!string.IsNullOrEmpty(pathEvento))
+            {
+                // Crear la instancia del evento de FMOD
+                vozInstance = FMODUnity.RuntimeManager.CreateInstance(pathEvento);
+
+                // VR: Posicionar el audio 3D de forma realista en el espacio del NPC Gaueko
+                vozInstance.set3DAttributes(FMODUnity.RuntimeUtils.To3DAttributes(gameObject));
+
+                // Iniciar el audio
+                vozInstance.start();
+            }
+        }
     }
 
     public void ApagarTodo()
     {
+        // ¡NUEVO! Si se cierra el canvas o el jugador se aleja, la voz se apaga suavemente (Fadeout)
+        vozInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+        vozInstance.release();
+
         enConversacion = false;
         panelPregunta.SetActive(false);
         panelDialogo.SetActive(false);
+    }
+
+    private void OnDestroy()
+    {
+        // Limpieza obligatoria de FMOD en memoria
+        vozInstance.release();
     }
 }
