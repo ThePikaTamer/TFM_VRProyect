@@ -42,7 +42,7 @@ MonoBehaviour:
   Path: Assets/@MyAssets/FMOD/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639172995140112028
+  lastModified: 639173305551322010
   FileSizes:
   - Name: 
     Value: 1918
@@ -116,7 +116,7 @@ MonoBehaviour:
   Path: Assets/@MyAssets/FMOD/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639172995140096892
+  lastModified: 639173305551312005
   FileSizes: []
   Exists: 1
 --- !u!114 &-6252596847442378312
@@ -226,7 +226,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 5800
+  Length: 5600
 --- !u!114 &-4259740806852342371
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -253,7 +253,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 0
+  Length: 2150
 --- !u!114 &-3639605872396435960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -388,7 +388,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 4100
+  Length: 4050
 --- !u!114 &-1234818560449391245
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -469,7 +469,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 3900
+  Length: 3850
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -519,7 +519,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -8505141885991878181}
   cacheVersion: 131858
-  cacheTime: 639172995140112028
+  cacheTime: 639173305551322010
   SerializableEventsDict:
   - key: event:/SonidosObjetos/AguaFuente
     index: 0
@@ -708,7 +708,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 2200
+  Length: 2150
 --- !u!114 &5261993825611717664
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -762,7 +762,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 2300
+  Length: 2250
 --- !u!114 &6007284369393738857
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -789,7 +789,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 3500
+  Length: 3450
 --- !u!114 &6096586549738245107
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -843,7 +843,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 2000
+  Length: 1974
 --- !u!114 &8888347355269134589
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -870,7 +870,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 2800
+  Length: 2750
 --- !u!114 &8955448723476683098
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -897,4 +897,4 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 1350
+  Length: 1310
