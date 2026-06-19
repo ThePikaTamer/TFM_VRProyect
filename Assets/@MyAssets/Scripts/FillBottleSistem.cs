@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using FMODUnity;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -13,6 +14,8 @@ public class FillBottleSistem : MonoBehaviour
 
     private bool isFull = false;
     public bool correctDrink;
+
+    [SerializeField] private EventReference correctEvent;
 
     // Start is called before the first frame update
     void Start()
@@ -57,6 +60,8 @@ public class FillBottleSistem : MonoBehaviour
 
             if (currentWater >= maxWater)
             {
+                RuntimeManager.PlayOneShot(correctEvent, transform.position);
+
                 currentWater = maxWater;
                 isFull = true;
 

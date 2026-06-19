@@ -1107,6 +1107,13 @@ MonoBehaviour:
   maxWater: 5
   fillImageColor: {fileID: 3687399634671695513}
   correctDrink: 0
+  correctEvent:
+    Guid:
+      Data1: 502754643
+      Data2: 1190555755
+      Data3: 601156010
+      Data4: -638252197
+    Path: event:/CorrectItem
 --- !u!1001 &3452924407545495601
 PrefabInstance:
   m_ObjectHideFlags: 0
