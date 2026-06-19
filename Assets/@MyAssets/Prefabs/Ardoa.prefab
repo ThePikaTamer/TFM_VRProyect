@@ -350,7 +350,7 @@ RectTransform:
   m_Father: {fileID: 1771572878969993528}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -563,7 +563,7 @@ GameObject:
   - component: {fileID: 1772128084782547393}
   - component: {fileID: 2232371291143693125}
   m_Layer: 0
-  m_Name: GauekoTExtCanvas
+  m_Name: BotellaCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -705,7 +705,7 @@ RectTransform:
   m_Father: {fileID: 2025058741935832854}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -1105,6 +1105,7 @@ MonoBehaviour:
   fillSlider: {fileID: 2753804700601240738}
   currentWater: 0
   maxWater: 5
+  fillImageColor: {fileID: 3687399634671695513}
   correctDrink: 0
 --- !u!1001 &3452924407545495601
 PrefabInstance:

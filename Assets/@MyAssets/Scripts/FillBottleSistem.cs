@@ -9,6 +9,8 @@ public class FillBottleSistem : MonoBehaviour
     [SerializeField] float currentWater;
     [SerializeField] float maxWater = 5f;
 
+    [SerializeField] Image fillImageColor;
+
     private bool isFull = false;
     public bool correctDrink;
 
@@ -34,11 +36,24 @@ public class FillBottleSistem : MonoBehaviour
 
         if (isFull) return; // Si ya está lleno, no procesamos más
 
-        if (other.CompareTag("Water") || other.CompareTag("Wine"))
+        if (other.CompareTag("Water") || other.CompareTag("Wine") || other.CompareTag("Cola"))
         {
             // Aumentamos el líquido (puedes usar un valor menor a 1 si se llena muy rápido)
             currentWater += 0.1f;
             fillSlider.value = currentWater;
+
+            if(other.CompareTag("Wine"))
+            {
+                fillImageColor.color = Color.yellow;
+            }
+            else if(other.CompareTag("Water"))
+            {
+                fillImageColor.color = Color.blue;
+            }
+            else
+            {
+                fillImageColor.color = Color.red;
+            }
 
             if (currentWater >= maxWater)
             {
