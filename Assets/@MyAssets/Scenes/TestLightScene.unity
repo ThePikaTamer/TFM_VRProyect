@@ -27811,6 +27811,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   objectToSpawn: {fileID: 7655694381322244869, guid: d8110f1a0d245f84a971a49a11d64ab9, type: 3}
+  fireZiripot: {fileID: 1544112239}
   spawnPoint: {fileID: 354276547}
   throwForce: 3
   upwardModifier: 2
@@ -111760,6 +111761,11 @@ Transform:
   - {fileID: 226313548}
   m_Father: {fileID: 63049845}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1544112239 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1995349273146980, guid: ce4133109fd2cb7469faad8e7c4307a4, type: 3}
+  m_PrefabInstance: {fileID: 88116259}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1547807654
 GameObject:
   m_ObjectHideFlags: 0

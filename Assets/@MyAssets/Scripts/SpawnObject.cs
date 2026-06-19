@@ -7,7 +7,7 @@ using UnityEngine;
 public class SpawnObject : MonoBehaviour
 {
     public GameObject objectToSpawn; //tiene que ser un prefab
-    //public GameObject objectToThrow;
+    public GameObject fireZiripot;
 
     public Transform spawnPoint;
 
@@ -53,6 +53,7 @@ public class SpawnObject : MonoBehaviour
             rb.AddForce(forceDirection, ForceMode.Impulse);
         }
 
+        fireZiripot.SetActive(false);
 
         RuntimeManager.PlayOneShot(correctEvent, transform.position);
 
