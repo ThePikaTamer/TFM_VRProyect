@@ -114,7 +114,7 @@ public class DialogueNPC : MonoBehaviour
     private void EmpezarConversacion(string[] lineas, string[] audios)
     {
         lineasActuales = lineas;
-        lineasActuales = audios;
+        audiosActuales = audios;
         indiceLinea = 0;
         enConversacion = true;
         canvasDialogo.SetActive(true);

@@ -42,11 +42,38 @@ MonoBehaviour:
   Path: Assets/@MyAssets/FMOD/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639173305551322010
+  lastModified: 639174728323354605
   FileSizes:
   - Name: 
-    Value: 1918
+    Value: 3018
   Exists: 1
+--- !u!114 &-8170075906945509226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_4_Linea1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_4_Linea1
+  Guid:
+    Data1: -268483694
+    Data2: 1222310823
+    Data3: -1337342824
+    Data4: -1600641559
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3400
 --- !u!114 &-8013701373699954675
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74,6 +101,60 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 989
+--- !u!114 &-7905218176916270094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea12
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea12
+  Guid:
+    Data1: -1620053800
+    Data2: 1218091461
+    Data3: -1455899252
+    Data4: -871459526
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3400
+--- !u!114 &-7658810296499426452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea2
+  Guid:
+    Data1: 1139814970
+    Data2: 1230197974
+    Data3: -1414469472
+    Data4: -828065784
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 488
 --- !u!114 &-7626146773679802855
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -116,7 +197,7 @@ MonoBehaviour:
   Path: Assets/@MyAssets/FMOD/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639173305551312005
+  lastModified: 639174728323334604
   FileSizes: []
   Exists: 1
 --- !u!114 &-6252596847442378312
@@ -200,6 +281,87 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 44999
+--- !u!114 &-5450941325018350735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_5_Linea1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_5_Linea1
+  Guid:
+    Data1: -372282964
+    Data2: 1204810097
+    Data3: -597634660
+    Data4: -1925870434
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2900
+--- !u!114 &-5270863300852449974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_5_Linea3
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_5_Linea3
+  Guid:
+    Data1: 330249500
+    Data2: 1080977024
+    Data3: -1367357775
+    Data4: 957639057
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2500
+--- !u!114 &-5196902019074970077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_6_Linea1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_6_Linea1
+  Guid:
+    Data1: 538967263
+    Data2: 1226249861
+    Data3: -909170296
+    Data4: -241071219
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2900
 --- !u!114 &-4883032908328938098
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -227,6 +389,60 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 5600
+--- !u!114 &-4867484521425004315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_3_Linea2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_3_Linea2
+  Guid:
+    Data1: -2053692220
+    Data2: 1307594621
+    Data3: 1256641932
+    Data4: 1302989128
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4100
+--- !u!114 &-4862564135573078257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_5_Linea2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_5_Linea2
+  Guid:
+    Data1: 593990914
+    Data2: 1207432840
+    Data3: -595470714
+    Data4: -172932924
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3200
 --- !u!114 &-4259740806852342371
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -254,6 +470,60 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2150
+--- !u!114 &-3667121295410572793
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea7
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea7
+  Guid:
+    Data1: -851192794
+    Data2: 1156359353
+    Data3: 1368771218
+    Data4: -642448902
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2550
+--- !u!114 &-3641869189214069323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_1_Linea3
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_1_Linea3
+  Guid:
+    Data1: -1636293042
+    Data2: 1172495136
+    Data3: 448634256
+    Data4: 780018875
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4451
 --- !u!114 &-3639605872396435960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -281,6 +551,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 602
+--- !u!114 &-3125328726870362755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea6
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea6
+  Guid:
+    Data1: 1112771185
+    Data2: 1228092161
+    Data3: -2023550332
+    Data4: -1807591323
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4600
 --- !u!114 &-2597893572756548406
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -362,6 +659,87 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1184
+--- !u!114 &-2144270662704430026
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea11
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea11
+  Guid:
+    Data1: 760317889
+    Data2: 1337364907
+    Data3: -1402549875
+    Data4: -2056344718
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4700
+--- !u!114 &-1557918121253982398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_2_Linea2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_2_Linea2
+  Guid:
+    Data1: 1336629724
+    Data2: 1310773227
+    Data3: -147651416
+    Data4: 816044705
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3000
+--- !u!114 &-1330958591907809227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_7_Linea1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_7_Linea1
+  Guid:
+    Data1: -1783276758
+    Data2: 1333964470
+    Data3: 2052302720
+    Data4: 1528030700
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 488
 --- !u!114 &-1235604509627825647
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -443,6 +821,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 3900
+--- !u!114 &-998035718691667637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_3_Linea1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_3_Linea1
+  Guid:
+    Data1: 2098581831
+    Data2: 1146125118
+    Data3: 1374820753
+    Data4: -750327453
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1850
 --- !u!114 &-678710864510176567
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -470,6 +875,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 3850
+--- !u!114 &-571179134637435680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_1_Linea2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_1_Linea2
+  Guid:
+    Data1: -1962916366
+    Data2: 1282291465
+    Data3: 2114640310
+    Data4: 1454974856
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3100
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -512,6 +944,34 @@ MonoBehaviour:
   - {fileID: -1235604509627825647}
   - {fileID: 5261993825611717664}
   - {fileID: -678710864510176567}
+  - {fileID: 1524329117817972412}
+  - {fileID: -4862564135573078257}
+  - {fileID: 1971121624919400142}
+  - {fileID: -5270863300852449974}
+  - {fileID: -3667121295410572793}
+  - {fileID: -1330958591907809227}
+  - {fileID: 6803460328145829649}
+  - {fileID: -7658810296499426452}
+  - {fileID: -998035718691667637}
+  - {fileID: -3641869189214069323}
+  - {fileID: 1562953649202844540}
+  - {fileID: 7533356109244165752}
+  - {fileID: -3125328726870362755}
+  - {fileID: 6245282159012052332}
+  - {fileID: 3592515632565272897}
+  - {fileID: -8170075906945509226}
+  - {fileID: 6069561734012197990}
+  - {fileID: 5609010428428328966}
+  - {fileID: 4098019572411964489}
+  - {fileID: -5450941325018350735}
+  - {fileID: 3622991821299302046}
+  - {fileID: -2144270662704430026}
+  - {fileID: -4867484521425004315}
+  - {fileID: -7905218176916270094}
+  - {fileID: -1557918121253982398}
+  - {fileID: -5196902019074970077}
+  - {fileID: 30758245920968968}
+  - {fileID: -571179134637435680}
   EditorParameters:
   - {fileID: 6096586549738245107}
   MasterBanks:
@@ -519,7 +979,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -8505141885991878181}
   cacheVersion: 131858
-  cacheTime: 639173305551322010
+  cacheTime: 639174728323354605
   SerializableEventsDict:
   - key: event:/SonidosObjetos/AguaFuente
     index: 0
@@ -573,6 +1033,89 @@ MonoBehaviour:
     index: 24
   - key: event:/VO/Aker/Especial_Mal1
     index: 25
+  - key: event:/VO/Gaueko/Normal_Linea1
+    index: 26
+  - key: event:/VO/Gaueko/Pista_5_Linea2
+    index: 27
+  - key: event:/VO/Gaueko/Pista_4_Linea2
+    index: 28
+  - key: event:/VO/Gaueko/Pista_5_Linea3
+    index: 29
+  - key: event:/VO/Gaueko/Normal_Linea7
+    index: 30
+  - key: event:/VO/Gaueko/Pista_7_Linea1
+    index: 31
+  - key: event:/VO/Gaueko/Normal_Linea13
+    index: 32
+  - key: event:/VO/Gaueko/Normal_Linea2
+    index: 33
+  - key: event:/VO/Gaueko/Pista_3_Linea1
+    index: 34
+  - key: event:/VO/Gaueko/Pista_1_Linea3
+    index: 35
+  - key: event:/VO/Gaueko/Pista_1_Linea1
+    index: 36
+  - key: event:/VO/Gaueko/Normal_Linea3
+    index: 37
+  - key: event:/VO/Gaueko/Normal_Linea6
+    index: 38
+  - key: event:/VO/Gaueko/Normal_Linea8
+    index: 39
+  - key: event:/VO/Gaueko/Normal_Linea5
+    index: 40
+  - key: event:/VO/Gaueko/Pista_4_Linea1
+    index: 41
+  - key: event:/VO/Gaueko/Normal_Linea4
+    index: 42
+  - key: event:/VO/Gaueko/Normal_Linea9
+    index: 43
+  - key: event:/VO/Gaueko/Pista_7_Linea2
+    index: 44
+  - key: event:/VO/Gaueko/Pista_5_Linea1
+    index: 45
+  - key: event:/VO/Gaueko/Pista_2_Linea1
+    index: 46
+  - key: event:/VO/Gaueko/Normal_Linea11
+    index: 47
+  - key: event:/VO/Gaueko/Pista_3_Linea2
+    index: 48
+  - key: event:/VO/Gaueko/Normal_Linea12
+    index: 49
+  - key: event:/VO/Gaueko/Pista_2_Linea2
+    index: 50
+  - key: event:/VO/Gaueko/Pista_6_Linea1
+    index: 51
+  - key: event:/VO/Gaueko/Normal_Linea10
+    index: 52
+  - key: event:/VO/Gaueko/Pista_1_Linea2
+    index: 53
+--- !u!114 &30758245920968968
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea10
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea10
+  Guid:
+    Data1: -325327121
+    Data2: 1306066174
+    Data3: 561005700
+    Data4: -1433066900
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 5300
 --- !u!114 &236792262806504731
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -654,6 +1197,87 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 14000
+--- !u!114 &1524329117817972412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea1
+  Guid:
+    Data1: -1496870390
+    Data2: 1145035617
+    Data3: -1267631223
+    Data4: 298101776
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 6500
+--- !u!114 &1562953649202844540
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_1_Linea1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_1_Linea1
+  Guid:
+    Data1: -1506092963
+    Data2: 1074582252
+    Data3: 120534407
+    Data4: 100366902
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3900
+--- !u!114 &1971121624919400142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_4_Linea2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_4_Linea2
+  Guid:
+    Data1: -236927210
+    Data2: 1111924245
+    Data3: -1872830277
+    Data4: 1798319841
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2500
 --- !u!114 &2025037506062869908
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -682,6 +1306,87 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &3592515632565272897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea5
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea5
+  Guid:
+    Data1: -652398194
+    Data2: 1112057904
+    Data3: 507486623
+    Data4: -1459632026
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2600
+--- !u!114 &3622991821299302046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_2_Linea1
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_2_Linea1
+  Guid:
+    Data1: -279863378
+    Data2: 1211444969
+    Data3: -1559394133
+    Data4: 1737752490
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2650
+--- !u!114 &4098019572411964489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Pista_7_Linea2
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Pista_7_Linea2
+  Guid:
+    Data1: -1663102046
+    Data2: 1137943281
+    Data3: 143369650
+    Data4: 1089358689
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 488
 --- !u!114 &4558273829904699648
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -736,6 +1441,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 4400
+--- !u!114 &5609010428428328966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea9
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea9
+  Guid:
+    Data1: -586435433
+    Data2: 1109661348
+    Data3: 1262640802
+    Data4: -781683876
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4000
 --- !u!114 &5719629822455946720
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -790,6 +1522,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 3450
+--- !u!114 &6069561734012197990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea4
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea4
+  Guid:
+    Data1: 1484496275
+    Data2: 1119128001
+    Data3: 1338670720
+    Data4: -1204520777
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 5500
 --- !u!114 &6096586549738245107
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -817,6 +1576,33 @@ MonoBehaviour:
   - Monte
   - Rio
   Exists: 1
+--- !u!114 &6245282159012052332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea8
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea8
+  Guid:
+    Data1: -1175458168
+    Data2: 1258044985
+    Data3: -16413516
+    Data4: 936491671
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4300
 --- !u!114 &6652411516999877618
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -844,6 +1630,60 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1974
+--- !u!114 &6803460328145829649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea13
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea13
+  Guid:
+    Data1: -1415710673
+    Data2: 1082739903
+    Data3: -1377260409
+    Data4: -2076842977
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4100
+--- !u!114 &7533356109244165752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/VO/Gaueko/Normal_Linea3
+  m_EditorClassIdentifier: 
+  Path: event:/VO/Gaueko/Normal_Linea3
+  Guid:
+    Data1: 1928990571
+    Data2: 1254557298
+    Data3: 1667421064
+    Data4: -634534869
+  Banks:
+  - {fileID: -7569065897351068234}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2800
 --- !u!114 &8888347355269134589
 MonoBehaviour:
   m_ObjectHideFlags: 0

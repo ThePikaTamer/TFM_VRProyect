@@ -47,8 +47,8 @@
     {
       "clave": "incorrecto",
       "lineas": [
-        "Esta no es la bebida que necesito, necesito que me traigas una diferente.",
-        "Vuelve a intentarlo."
+        "¡Esta no es la bebida que necesito, necesito que me traigas una diferente!",
+        "¡Vuelve a intentarlo!"
       ],
       "audios": [
         "event:/VO/Aker/Especial_Mal1",

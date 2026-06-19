@@ -12,6 +12,7 @@
         "pero tú si puedes al ser un vástago del día.",
         "La llave se ha dividido en 4 partes y diferentes personajes las tienen en su posesión,",
         "si les ayudas seguramente te den su parte a cambio.",
+        "No temas, no te harán nada, ya que eres un vástago de la noche también.",
         "Yo tengo la primera parte, ten, colócala en la plataforma del centro,",
         "se abrirán espacios en miniatura a los que podrás acceder.",
         "Si necesitas ayuda no dudes en hablar conmigo."
@@ -28,7 +29,8 @@
         "event:/VO/Gaueko/Normal_Linea9",
         "event:/VO/Gaueko/Normal_Linea10",
         "event:/VO/Gaueko/Normal_Linea11",
-        "event:/VO/Gaueko/Normal_Linea12"
+        "event:/VO/Gaueko/Normal_Linea12",
+        "event:/VO/Gaueko/Normal_Linea13"
       ]
     },
     {
