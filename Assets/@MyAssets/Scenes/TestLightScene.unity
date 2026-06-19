@@ -1504,7 +1504,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &31972259
 Transform:
   m_ObjectHideFlags: 0
@@ -38301,7 +38301,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &480107751
 Transform:
   m_ObjectHideFlags: 0
@@ -39102,7 +39102,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &489207340
 Transform:
   m_ObjectHideFlags: 0
@@ -43049,15 +43049,15 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 531653343}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.07, y: 0.07, z: 0.07}
+  m_LocalPosition: {x: 0, y: 0, z: -0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1524551693}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.948, y: 0.845}
+  m_AnchoredPosition: {x: 1.088, y: 0.94}
   m_SizeDelta: {x: 1.606, y: 2.016}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &531653345
@@ -85899,7 +85899,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1100940598}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.6, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -85907,7 +85907,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 2.312, y: -0.17}
+  m_AnchoredPosition: {x: 2.374, y: -0.3}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1100940600
@@ -85930,34 +85930,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Ziripot gaixoa lurrera erori zen. Altxatzen saiatu zen, baina alferrik,
-    baldarregia zen bere gorputz pot\xF3lo hura mugitzeko.Bitartean, Miel Otxinek
-    eta Zaldikok barre egiten zioten Ziripot gizarajoari.\r\n\r\n-Altxa zaitez lurretik,
-    potolo-kokolo! -esaten zioten burlaka.\r\n\nGaua etorri zen eta denak etxera
-    bildu ziren. Miel Otxin eta Zaldiko ere lotara Joan ziren. Herria hutsik zegoen.
-    Ziripot gaixoa bakarrik geratu zen herriko plazan, lurretik altxa ezinik. Inork
-    laguntzen ez bazion, han igaro beharko zuen gau osoa.\r\n\r\nBaina gauerdian,
-    herriko jendea agertzen hasi zen isil-isilik. Zazpi gizonen artean zutik jarri
-    zuten Ziripot.\r\n\n-Ez dago eskubiderik. Honek ezin du horrela segi -kexatu
-    zen emakume bat.\r\n\r\n-Baina zer egin dezakegu guk? Oso ahulak gara Miel Otxin
-    erraldoiari eta Zaldikori aurre egiteko -esan zuen gizon batek.\r\n\r\nDenak
-    isilik geratu ziren. Orduan Ziripotek hitz egin zuen.\r\n\n-Erleak ere oso txikiak
-    eta ahulak dira banan-banan hartuz gero. Baina erlauntzako erle guztiek eraso
-    eginez gero, nor ez da izutzen?\r\n\r\nBerehala ulertu zuten herrikoek Ziripotek
-    adierazi nahi izan ziena. Beraiek ere erleak bezain ahulak ziren banan\u2013banan
-    hartuz gero. Baina denak elkartzen baziren, erraz menperatuko zituzten Miel Otxin
-    eta Zaldiko.\r\n\r\nEtxera joan eta igitaiak, aitzurrak eta sardeak hartu zituzten.
-    Eta gero Miel Otxin eta Zaldikoren bila joan ziren denak batera. Zaldikok, ordea,
-    ihes egin zuen, zaldi hankekin erraz egiten baita korrika. Baina Miel Otxin erraldoia
-    harrapatu egin zuten.\r\n\r\nHerritarrek damutzeko eta barkamena eskatzeko esan
-    zioten Miel Otxini. Baina Miel Otxinek harro-harro erantzun zien:\r\n\n-Ni damutzeko
-    eta zuei barkamena eskatzeko? Ez horixe! Kakanarru halakoak! Ikusiko duzue, ikusiko
-    duzue\u2026 -egin zien amenazu.\r\n\nOrduan, epaiketa egin zioten Miel Otxini
-    herriko plazan, eta denek aho batez erabaki zuten erraldoia sutan erre behar
-    zela. Eta halaxe egin zuten.\n\n\nDena pasatu zenean, lasaitasuna itzuli zen
-    berriro ere herrira. Ziripotek kontu zaharrak eta ipuinak kontatzen jarraitu
-    zuen, eta berriro pozik eta zoriontsu bizi izan ziren Lantzeko herrian.\n\n\nZiripot,
-    Ziripot, Ziripot maitagarria, kontalari, kontalari, kontalari miresgarria."
+  m_text: Behin batean, orain dela urte asko eta asko, ...
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -85984,8 +85957,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.04
-  m_fontSizeBase: 0.04
+  m_fontSize: 0.3
+  m_fontSizeBase: 0.3
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -108072,7 +108045,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1484288792
 Transform:
   m_ObjectHideFlags: 0
@@ -109567,7 +109540,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1511284194}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.6, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -109575,7 +109548,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.179, y: -0.17}
+  m_AnchoredPosition: {x: 0.179, y: 0.31}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1511284196
@@ -109598,37 +109571,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Behin batean, orain dela urte asko eta asko, Ziripot izeneko gizon bat
-    bizi zen Lantzeko herrian. Gizon potolo -potoloa zen Ziripot. Ia ezin zuen ibili
-    ere egin, hortik atera kontuak zein gizena eta makala zen. Baina gizon patxadatsua
-    eta alaia zen Ziripot, eta denek maite zuten herrian.\r\n\nHain gizena eta baldarra
-    zenez, ez zen lanerako gauza. Baina gauza bat egiten zuen ondo Ziripotek: ipuinak
-    kontatu.\r\n\nIpuinen truke, herritarrek jatekoa eta edatekoa ematen zizkioten
-    Ziripoti:\r\n\n-Tori, Ziripot, gaur gazta puska bat eta ogia ekarri dizkizut
-    -esaten zion batek.\r\n\n-Eta nik ardo pitxer bat -beste batek.\r\n\nBeste batek
-    haragi egosi pixka bat ekarriko zion, eta hurrengoak katilukada bat salda bero.
-    Eta orduan, Ziripotek ipuin polit bat kontatzen zien esker onez. Bake ederrean
-    eta pozik bizi ziren denak Lantzeko herrian.\r\n\r\nBaina, egun batean, Miel
-    Otxin izeneko erraldoi bat azaldu zen, eta harekin Zaldiko etorri zen, erdi gizon
-    erdi zaldi zen izaki bat.Zakarra eta gaiztoa zen Miel Otxin, eta deabrua bera
-    bezain bihurria Zaldiko.\n\nEtorri orduko, herritar guztiak bildu zituzten herriko
-    plazan eta hala esan zien Miel Otxinek trumoia bezalako ahots beldurgarriaz:\r\n\n-Hernendik
-    aurrera guk agintzen dugu herri honetan. Eta entzun ongi guztiok! Zuetako bakoitzak
-    zerbait ekarri beharko digu etxetik egunero-egunero, bestelaaa\u2026! -egin zien
-    mehatxu Miel Otxinek.\r\n\nJendea marmarka hasi zen protesta eginez, baina Miel
-    Otxinek isilarazi egin zituen berehala.\r\n\r\n-Ixo! Demonio kaikuak! Eta hobe
-    duzue gure aginduak betetzea -esan zuen garrasika Miel Otxinek.\r\n\r\nJende
-    guztia beldurturik zegoen eta Miel Otxinek agindutakoa betetzen hasi ziren guztiak.
-    Miel Otxin eta Zaldiko plazaren erdian jartzen ziren egunero eta herriko jendeak
-    zerbait eramaten zien etxetik. Ziripot zen ezer eramaten ez zien bakarra, gaixoak
-    ez baitzuen zer eramanik.\r\n\n\rBehin hala esan zion Miel Otxinek Ziripoti,
-    petral-petral eginda:\r\n\n-Aizu, pot\xF3lo, zatoz hona!\r\n\r\nZiripot gizarajoa
-    makal-makal hurbildu zen.\r\n\r\n-Zuk zergatik ez diguzu ezer ekartzen, e? -galdetu
-    zion zakar-zakar Miel Otxinek.\r\n\n-Ezer ez duenak ezin ezer eman -erantzun
-    zion Ziripotek.\r\n\r\n-Aizu, tontolo-potolo, gurekin txantxa gutxi gero! -egin
-    zion garrasi Miel Otxinek.\r\n\r\nZaldiko ere haserre zegoen eta Ziripotengana
-    joanez, ostiko bat eman zion bere zaldi hanka haiekin.\r\n\n-Tori! Guri adarra
-    jo nahi izateagatik!"
+  m_text: "Ziripot eta\n Miel Otxin"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -109655,15 +109598,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.04
-  m_fontSizeBase: 0.04
+  m_fontSize: 0.5
+  m_fontSizeBase: 0.5
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_wordSpacing: 0
@@ -138365,7 +138308,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1857871005
 Transform:
   m_ObjectHideFlags: 0
@@ -139419,6 +139362,10 @@ PrefabInstance:
       value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 2465367846929820204, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2465367846929820204, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
@@ -139449,6 +139396,10 @@ PrefabInstance:
     - target: {fileID: 2990443612356326601, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_Layer
       value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2990443612356326601, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2990443612356326601, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -139923,6 +139874,10 @@ PrefabInstance:
       value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7747709649658836421, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7747709649658836421, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
@@ -139951,6 +139906,10 @@ PrefabInstance:
       value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 8025240494742943895, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8025240494742943895, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
@@ -139965,6 +139924,10 @@ PrefabInstance:
     - target: {fileID: 8438392474296575168, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_Layer
       value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8438392474296575168, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8438392474296575168, guid: a0ea40bd139aedc43b0e8374d6139437, type: 3}
       propertyPath: m_StaticEditorFlags
